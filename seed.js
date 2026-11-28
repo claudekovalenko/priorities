@@ -2853,8 +2853,14 @@ window.PRIORITY_SEED = {
       {
         "id": "i_2unqsr9amvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Spend some time in prayer.",
         "areaId": "a_ni4h5dgymucyoq4w"
+      },
+      {
+        "id": "i_3bwv8zyumwbqz6a7",
+        "title": "Purity checkup and cleanup",
+        "note": "Includes the digital cleanup.",
+        "areaId": null
       },
       {
         "id": "i_x3fforcbmvx7i7gp",
@@ -2869,16 +2875,34 @@ window.PRIORITY_SEED = {
         "areaId": "a_d4q7ig0emucyoq4w"
       },
       {
-        "id": "i_3bwv8zyumwbqz6a7",
-        "title": "Digital cleanup",
-        "note": "Continually, every day but Sunday, through the end of the year.",
-        "areaId": null
+        "id": "i_uu9opdvnmx120nc8",
+        "title": "Seminary",
+        "note": "Some seminary stuff.",
+        "areaId": "a_7fukniewmucyoq4w"
+      },
+      {
+        "id": "i_uxd1hgammx120nc8",
+        "title": "Work",
+        "note": "Some work stuff.",
+        "areaId": "a_t4nwh5czmucyoq4w"
+      },
+      {
+        "id": "i_qrgwh624mx120nc8",
+        "title": "Marriage prep",
+        "note": "",
+        "areaId": "a_blg8d4dnmucyoq4w"
       },
       {
         "id": "i_wwybhq7dmw130r11",
         "title": "Strength and muscle gain",
         "note": "Eat well and hit my goals in a healthy way, each day. Daily through the end of the year.",
         "areaId": "a_6iees2memuenirlc"
+      },
+      {
+        "id": "i_s4lp8aswmx120nc8",
+        "title": "Preparation for kids",
+        "note": "",
+        "areaId": "a_i440wh9vmucyoq4w"
       }
     ],
     "2026-11-29": [
