@@ -2939,6 +2939,12 @@ window.PRIORITY_SEED = {
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
+        "id": "i_yxbxdnk5mx3mkoyb",
+        "title": "Recovery",
+        "note": "Coming back around with it.",
+        "areaId": null
+      },
+      {
         "id": "i_j8sxnghsmvx7i7gp",
         "title": "Review goals and rhythms",
         "note": "Daily through the end of the year. A priority.",
@@ -2955,6 +2961,18 @@ window.PRIORITY_SEED = {
         "title": "Digital cleanup",
         "note": "Continually, every day but Sunday, through the end of the year.",
         "areaId": null
+      },
+      {
+        "id": "i_0x6s80a2mx3mkoyb",
+        "title": "Finances",
+        "note": "Working on them and developing them.",
+        "areaId": "a_9oaz1uz4muohzf1y"
+      },
+      {
+        "id": "i_6qvzzziwmx3mkoyb",
+        "title": "Purchase tickets to Hawaii",
+        "note": "",
+        "areaId": "a_vban11q9mucyoq4w"
       },
       {
         "id": "i_bkhggn0qmw130r11",
