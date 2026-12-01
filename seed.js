@@ -2989,6 +2989,18 @@ window.PRIORITY_SEED = {
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
+        "id": "i_cuymbrnqmx59dsnd",
+        "title": "Seminary: lock in",
+        "note": "Finish all of it and crush it. An excellent essay, and ready for midterms. Get as far ahead as I can. Seminary is done December 8.",
+        "areaId": "a_7fukniewmucyoq4w"
+      },
+      {
+        "id": "i_i0gpz7nomwbqz6a7",
+        "title": "Purity",
+        "note": "Of course. Includes the digital cleanup.",
+        "areaId": null
+      },
+      {
         "id": "i_yrhgidormvx7i7gp",
         "title": "Review goals and rhythms",
         "note": "Daily through the end of the year. A priority.",
@@ -3001,16 +3013,28 @@ window.PRIORITY_SEED = {
         "areaId": "a_d4q7ig0emucyoq4w"
       },
       {
-        "id": "i_i0gpz7nomwbqz6a7",
-        "title": "Digital cleanup",
-        "note": "Continually, every day but Sunday, through the end of the year.",
-        "areaId": null
-      },
-      {
         "id": "i_c6l2aov1mw130r11",
         "title": "Strength and muscle gain",
-        "note": "Eat well and hit my goals in a healthy way, each day. Daily through the end of the year.",
+        "note": "Weight gain and muscle gain. Eat well and hit my goals in a healthy way.",
         "areaId": "a_6iees2memuenirlc"
+      },
+      {
+        "id": "i_mp3vyi7hmx59dsnd",
+        "title": "Preparation for marriage",
+        "note": "",
+        "areaId": "a_blg8d4dnmucyoq4w"
+      },
+      {
+        "id": "i_tiuu2mqemx59dsnd",
+        "title": "Podcast",
+        "note": "A little.",
+        "areaId": "a_t4nwh5czmucyoq4w"
+      },
+      {
+        "id": "i_bse3vzaqmx59dsnd",
+        "title": "Finance maintenance",
+        "note": "Just a little.",
+        "areaId": "a_9oaz1uz4muohzf1y"
       }
     ],
     "2026-12-02": [
@@ -3019,6 +3043,12 @@ window.PRIORITY_SEED = {
         "title": "God",
         "note": "Number one.",
         "areaId": "a_ni4h5dgymucyoq4w"
+      },
+      {
+        "id": "i_17z10c2hmx59dsnd",
+        "title": "Seminary: lock in",
+        "note": "Until it is done on December 8. Then AI and everything else.",
+        "areaId": "a_7fukniewmucyoq4w"
       },
       {
         "id": "i_w4gtbsikmvx7i7gp",
@@ -3053,6 +3083,12 @@ window.PRIORITY_SEED = {
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
+        "id": "i_mzm5kd1ymx59dsnd",
+        "title": "Seminary: lock in",
+        "note": "Until it is done on December 8. Then AI and everything else.",
+        "areaId": "a_7fukniewmucyoq4w"
+      },
+      {
         "id": "i_gcpw2ppzmvx7i7gp",
         "title": "Review goals and rhythms",
         "note": "Daily through the end of the year. A priority.",
@@ -3083,6 +3119,12 @@ window.PRIORITY_SEED = {
         "title": "God",
         "note": "Number one.",
         "areaId": "a_ni4h5dgymucyoq4w"
+      },
+      {
+        "id": "i_y7xz4mlfmx59dsnd",
+        "title": "Seminary: lock in",
+        "note": "Until it is done on December 8. Then AI and everything else.",
+        "areaId": "a_7fukniewmucyoq4w"
       },
       {
         "id": "i_kiubco9vmvx7i7gp",
@@ -3117,6 +3159,12 @@ window.PRIORITY_SEED = {
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
+        "id": "i_vwbobjo8mx59dsnd",
+        "title": "Seminary: lock in",
+        "note": "Until it is done on December 8. Then AI and everything else.",
+        "areaId": "a_7fukniewmucyoq4w"
+      },
+      {
         "id": "i_cfhdqfg3mvx7i7gp",
         "title": "Review goals and rhythms",
         "note": "Daily through the end of the year. A priority.",
@@ -3149,6 +3197,12 @@ window.PRIORITY_SEED = {
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
+        "id": "i_hcgtxjb1mx59dsnd",
+        "title": "Seminary: lock in",
+        "note": "Until it is done on December 8. Then AI and everything else.",
+        "areaId": "a_7fukniewmucyoq4w"
+      },
+      {
         "id": "i_7l4kje4ymvx7i7gp",
         "title": "Review goals and rhythms",
         "note": "Daily through the end of the year. A priority.",
@@ -3173,6 +3227,12 @@ window.PRIORITY_SEED = {
         "title": "God",
         "note": "Number one.",
         "areaId": "a_ni4h5dgymucyoq4w"
+      },
+      {
+        "id": "i_gfyu4asfmx59dsnd",
+        "title": "Seminary: lock in",
+        "note": "Until it is done on December 8. Then AI and everything else.",
+        "areaId": "a_7fukniewmucyoq4w"
       },
       {
         "id": "i_ul3rfpw9mvx7i7gp",
@@ -3205,6 +3265,12 @@ window.PRIORITY_SEED = {
         "title": "God",
         "note": "Number one.",
         "areaId": "a_ni4h5dgymucyoq4w"
+      },
+      {
+        "id": "i_8s5911c0mx59dsnd",
+        "title": "Seminary: lock in",
+        "note": "Until it is done on December 8. Then AI and everything else.",
+        "areaId": "a_7fukniewmucyoq4w"
       },
       {
         "id": "i_vks0d0fqmvx7i7gp",
@@ -3951,6 +4017,47 @@ window.PRIORITY_SEED = {
     ]
   },
   "horizons": {
+    "month:2026-12": [
+      {
+        "id": "h_gfs4oqu1mx59dsnd",
+        "title": "Finish seminary strong",
+        "note": "Done December 8.",
+        "areaId": "a_7fukniewmucyoq4w",
+        "done": false
+      },
+      {
+        "id": "h_ld30qgxjmx59dsnd",
+        "title": "AI work",
+        "note": "After seminary is done.",
+        "areaId": "a_t4nwh5czmucyoq4w",
+        "done": false
+      },
+      {
+        "id": "h_lc4ynp2amx59dsnd",
+        "title": "December break: think and plan",
+        "note": "Plan all kinds of stuff once seminary is finished.",
+        "areaId": null,
+        "done": false
+      }
+    ],
+    "week:2026-11-30": [
+      {
+        "id": "h_9et9bpxnmx59dsnd",
+        "title": "Lock in on seminary",
+        "note": "An excellent essay, and ready for midterms. Get as far ahead as I can.",
+        "areaId": "a_7fukniewmucyoq4w",
+        "done": false
+      }
+    ],
+    "week:2026-12-07": [
+      {
+        "id": "h_8u93zxeemx59dsnd",
+        "title": "Finish seminary",
+        "note": "Done December 8. Then AI and everything else.",
+        "areaId": "a_7fukniewmucyoq4w",
+        "done": false
+      }
+    ],
     "year:2026": [
       {
         "id": "h_gn5buw6tmwkg2qho",
