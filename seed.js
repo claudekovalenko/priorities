@@ -3045,10 +3045,22 @@ window.PRIORITY_SEED = {
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
+        "id": "i_8c4oxmssmwbqz6a7",
+        "title": "Purity",
+        "note": "Includes the digital cleanup.",
+        "areaId": null
+      },
+      {
         "id": "i_17z10c2hmx59dsnd",
         "title": "Seminary: lock in",
         "note": "Until it is done on December 8. Then AI and everything else.",
         "areaId": "a_7fukniewmucyoq4w"
+      },
+      {
+        "id": "i_twe3c6d6mx68qa0t",
+        "title": "The work project",
+        "note": "",
+        "areaId": "a_t4nwh5czmucyoq4w"
       },
       {
         "id": "i_w4gtbsikmvx7i7gp",
@@ -3061,12 +3073,6 @@ window.PRIORITY_SEED = {
         "title": "Find a home church in my area",
         "note": "A great priority. Every day until I find one.",
         "areaId": "a_d4q7ig0emucyoq4w"
-      },
-      {
-        "id": "i_8c4oxmssmwbqz6a7",
-        "title": "Digital cleanup",
-        "note": "Continually, every day but Sunday, through the end of the year.",
-        "areaId": null
       },
       {
         "id": "i_9lowzpoxmw130r11",
