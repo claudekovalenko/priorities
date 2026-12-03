@@ -3057,8 +3057,44 @@ window.PRIORITY_SEED = {
         "areaId": "a_7fukniewmucyoq4w"
       },
       {
+        "id": "i_t5gsxk76mx71gj52",
+        "title": "Practice tests",
+        "note": "Two or three. Go through them and get corrected. Maybe a little ambitious.",
+        "areaId": "a_7fukniewmucyoq4w"
+      },
+      {
+        "id": "i_6xz6hqe7mx71gj52",
+        "title": "Paper: go through the annotations",
+        "note": "Adjust what I have so far.",
+        "areaId": "a_7fukniewmucyoq4w"
+      },
+      {
+        "id": "i_pyffdri4mx71gj52",
+        "title": "Paper: the doctrine of God part",
+        "note": "Go over it slightly and adjust it for the actual section.",
+        "areaId": "a_7fukniewmucyoq4w"
+      },
+      {
+        "id": "i_ixc4hlp8mx71gj52",
+        "title": "Fill in everything in Moodle",
+        "note": "Complete all of it. This one especially will feel good.",
+        "areaId": "a_7fukniewmucyoq4w"
+      },
+      {
+        "id": "i_euwg5wwxmx71gj52",
+        "title": "Hammer in vocab",
+        "note": "That would be excellent.",
+        "areaId": "a_7fukniewmucyoq4w"
+      },
+      {
         "id": "i_twe3c6d6mx68qa0t",
         "title": "The work project",
+        "note": "",
+        "areaId": "a_t4nwh5czmucyoq4w"
+      },
+      {
+        "id": "i_4cntw41omx71gj52",
+        "title": "Send the link to the social media group chat",
         "note": "",
         "areaId": "a_t4nwh5czmucyoq4w"
       },
