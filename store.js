@@ -88,19 +88,66 @@
     };
   }
 
+  // Smaller pieces of one priority, ticked off as they get done. They belong
+  // to the priority they sit under and never take a number of their own.
+  function cleanSteps(rawSteps) {
+    const out = [];
+    for (const st of Array.isArray(rawSteps) ? rawSteps : []) {
+      if (!st || typeof st.id !== 'string' || typeof st.title !== 'string') continue;
+      out.push({
+        id: st.id,
+        title: st.title,
+        note: typeof st.note === 'string' ? st.note : '',
+        done: Boolean(st.done),
+      });
+    }
+    return out;
+  }
+
   function cleanItems(rawItems, areaIds) {
     const out = [];
     for (const it of Array.isArray(rawItems) ? rawItems : []) {
       if (!it || typeof it.id !== 'string' || typeof it.title !== 'string') continue;
       const areaId = typeof it.areaId === 'string' ? it.areaId : (typeof it.tierId === 'string' ? it.tierId : null);
-      out.push({
+      const item = {
         id: it.id,
         title: it.title,
         note: typeof it.note === 'string' ? it.note : '',
         areaId: areaId && areaIds.has(areaId) ? areaId : null,
-      });
+      };
+      const steps = cleanSteps(it.steps);
+      if (steps.length) item.steps = steps;
+      out.push(item);
     }
     return out;
+  }
+
+  // Steps for an item built from another one. `fresh` gives new ids and
+  // clears the ticks, for a copy that starts over. `mine` is the item being
+  // replaced, whose ticks carry over by id and then by name.
+  function carrySteps(item, source, opts) {
+    const theirs = cleanSteps(source && source.steps);
+    if (!theirs.length) return item;
+    const fresh = opts && opts.fresh;
+    const mine = opts && opts.mine ? cleanSteps(opts.mine.steps) : [];
+    const doneIds = new Set(mine.filter((st) => st.done).map((st) => st.id));
+    const doneNames = new Set(mine.filter((st) => st.done).map((st) => st.title.trim().toLowerCase()));
+    item.steps = theirs.map((st) => ({
+      id: fresh ? uid('t') : st.id,
+      title: st.title,
+      note: st.note,
+      done: fresh ? false : (doneIds.has(st.id) || doneNames.has(st.title.trim().toLowerCase())),
+    }));
+    return item;
+  }
+
+  // What a list says, ignoring what has been ticked: titles and notes of each
+  // item and of its steps, in order.
+  function sameWording(a, b) {
+    if (a.title !== b.title || a.note !== b.note) return false;
+    const x = cleanSteps(a.steps);
+    const y = cleanSteps(b.steps);
+    return x.length === y.length && x.every((st, i) => st.title === y[i].title && st.note === y[i].note);
   }
 
   // Accepts version 1 (one standing list), version 2 (per-day plans grouped
@@ -354,11 +401,11 @@
   }
 
   function seedPlanFromTemplate(state, date) {
-    return setPlan(state, date, state.template.map((it) => ({ ...it, id: uid('i') })));
+    return setPlan(state, date, state.template.map((it) => carrySteps({ ...it, id: uid('i'), steps: [] }, it, { fresh: true })));
   }
 
   function seedPlanFromDate(state, date, sourceDate) {
-    return setPlan(state, date, planFor(state, sourceDate).map((it) => ({ ...it, id: uid('i') })));
+    return setPlan(state, date, planFor(state, sourceDate).map((it) => carrySteps({ ...it, id: uid('i'), steps: [] }, it, { fresh: true })));
   }
 
   function clearPlan(state, date) {
@@ -416,6 +463,40 @@
     s.plans[date] = s.plans[date].filter((it) => it.id !== itemId);
     for (const l of s.logs) if (l.date === date && l.itemId === itemId) l.itemId = null;
     if (s.reflections[date]) delete s.reflections[date].scores[itemId];
+    return s;
+  }
+
+  // ---- Steps under a day's priority -------------------------------------
+
+  function addStep(state, date, itemId, title, note) {
+    const trimmed = String(title || '').trim();
+    if (!trimmed) return state;
+    const s = clone(state);
+    const it = (s.plans[date] || []).find((x) => x.id === itemId);
+    if (!it) return state;
+    if (!Array.isArray(it.steps)) it.steps = [];
+    it.steps.push({ id: uid('t'), title: trimmed, note: String(note || '').trim(), done: false });
+    return s;
+  }
+
+  function updateStep(state, date, itemId, stepId, fields) {
+    const s = clone(state);
+    const it = (s.plans[date] || []).find((x) => x.id === itemId);
+    const st = it && Array.isArray(it.steps) ? it.steps.find((x) => x.id === stepId) : null;
+    if (!st) return state;
+    if (typeof fields.title === 'string' && fields.title.trim()) st.title = fields.title.trim();
+    if (typeof fields.note === 'string') st.note = fields.note.trim();
+    if ('done' in fields) st.done = Boolean(fields.done);
+    return s;
+  }
+
+  function removeStep(state, date, itemId, stepId) {
+    const it = planFor(state, date).find((x) => x.id === itemId);
+    if (!it || !Array.isArray(it.steps) || !it.steps.some((x) => x.id === stepId)) return state;
+    const s = clone(state);
+    const own = s.plans[date].find((x) => x.id === itemId);
+    own.steps = own.steps.filter((x) => x.id !== stepId);
+    if (!own.steps.length) delete own.steps;
     return s;
   }
 
@@ -629,7 +710,10 @@
     if (!it) return state;
     const name = it.title.trim().toLowerCase();
     if (planFor(state, date).some((x) => x.title.trim().toLowerCase() === name)) return state;
-    return addPlanItem(state, date, it.title, it.note, it.areaId);
+    const next = addPlanItem(state, date, it.title, it.note, it.areaId);
+    const list = next.plans[date];
+    list[list.length - 1] = carrySteps(list[list.length - 1], it, { fresh: true });
+    return next;
   }
 
   function remapAreas(s, other) {
@@ -664,7 +748,7 @@
       const theirs = horizonFor(other, key);
       if (!mine.length || !theirs.length) return false;
       if (mine.length !== theirs.length) return true;
-      return mine.some((it, i) => it.title !== theirs[i].title || it.note !== theirs[i].note);
+      return mine.some((it, i) => !sameWording(it, theirs[i]));
     }).sort();
   }
 
@@ -682,13 +766,13 @@
       const mine = horizonFor(s, key);
       const doneIds = new Set(mine.filter((it) => it.done).map((it) => it.id));
       const doneNames = new Set(mine.filter((it) => it.done).map((it) => it.title.trim().toLowerCase()));
-      s.horizons[key] = horizonFor(other, key).map((it) => ({
+      s.horizons[key] = horizonFor(other, key).map((it) => carrySteps({
         id: it.id,
         title: it.title,
         note: it.note,
         areaId: it.areaId && remap.has(it.areaId) ? remap.get(it.areaId) : null,
         done: doneIds.has(it.id) || doneNames.has(it.title.trim().toLowerCase()),
-      }));
+      }, it, { mine: mine.find((x) => x.id === it.id) || mine.find((x) => x.title === it.title) || null }));
     }
     return s;
   }
@@ -797,12 +881,12 @@
     }
 
     for (const date of dates) {
-      s.plans[date] = other.plans[date].map((it) => ({
+      s.plans[date] = other.plans[date].map((it) => carrySteps({
         id: it.id,
         title: it.title,
         note: it.note,
         areaId: it.areaId && remap.has(it.areaId) ? remap.get(it.areaId) : null,
-      }));
+      }, it));
     }
     return s;
   }
@@ -824,12 +908,12 @@
       }
       remap.set(a.id, byName.get(key));
     }
-    s.plans[toDate] = theirs.map((it) => ({
+    s.plans[toDate] = theirs.map((it) => carrySteps({
       id: uid('i'),
       title: it.title,
       note: it.note,
       areaId: it.areaId && remap.has(it.areaId) ? remap.get(it.areaId) : null,
-    }));
+    }, it, { fresh: true }));
     return s;
   }
 
@@ -843,7 +927,7 @@
       const theirs = other.plans[date] || [];
       if (!mine.length || !theirs.length) return false;
       if (mine.length !== theirs.length) return true;
-      return mine.some((it, i) => it.title !== theirs[i].title || it.note !== theirs[i].note);
+      return mine.some((it, i) => !sameWording(it, theirs[i]));
     }).sort();
   }
 
@@ -866,13 +950,15 @@
       remap.set(a.id, byName.get(key));
     }
 
-    const oldTitleById = new Map(planFor(s, date).map((it) => [it.id, it.title]));
-    s.plans[date] = theirs.map((it) => ({
+    const before = planFor(s, date);
+    const oldTitleById = new Map(before.map((it) => [it.id, it.title]));
+    const mineFor = (it) => before.find((x) => x.id === it.id) || before.find((x) => x.title === it.title) || null;
+    s.plans[date] = theirs.map((it) => carrySteps({
       id: it.id,
       title: it.title,
       note: it.note,
       areaId: it.areaId && remap.has(it.areaId) ? remap.get(it.areaId) : null,
-    }));
+    }, it, { mine: mineFor(it) }));
 
     const ids = new Set(s.plans[date].map((it) => it.id));
     const idByTitle = new Map(s.plans[date].map((it) => [it.title, it.id]));
@@ -1136,6 +1222,9 @@
     movePlanItem,
     removePlanItem,
     promoteToTemplate,
+    addStep,
+    updateStep,
+    removeStep,
     addLog,
     moveLog,
     removeLog,

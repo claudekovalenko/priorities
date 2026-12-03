@@ -303,9 +303,46 @@
     return wrap;
   }
 
+  function renderSteps(it, date) {
+    const steps = it.steps || [];
+    const wrap = h('div', { class: 'steps-wrap' });
+    if (steps.length) {
+      const doneCount = steps.filter((st) => st.done).length;
+      wrap.appendChild(h('p', { class: 'steps-count', text: doneCount + ' of ' + steps.length + ' steps' }));
+      wrap.appendChild(h('ul', { class: 'steps' }, steps.map((st) => h('li', { class: st.done ? 'done' : '' },
+        h('button', {
+          class: 'tick small', type: 'button', 'aria-pressed': st.done ? 'true' : 'false',
+          'aria-label': (st.done ? 'Mark not done: ' : 'Mark done: ') + st.title,
+          onclick: () => commit(S.updateStep(state, date, it.id, st.id, { done: !st.done })),
+        }, st.done ? '✓' : ''),
+        h('div', { class: 'step-text' },
+          h('span', { class: 'step-title', text: st.title }),
+          st.note ? h('span', { class: 'step-note', text: st.note }) : null),
+        h('button', { class: 'del', type: 'button', 'aria-label': 'Remove step ' + st.title, onclick: () => commit(S.removeStep(state, date, it.id, st.id)) }, '×')))));
+    }
+    if (ui.adding === 'step-' + it.id) {
+      const input = h('input', { type: 'text', id: 'add-step-' + it.id, placeholder: 'A step under ' + it.title, 'aria-label': 'Add a step', autocomplete: 'off' });
+      const save = () => {
+        const text = input.value.trim();
+        if (!text) { ui.adding = null; render(); return; }
+        commit(S.addStep(state, date, it.id, text, ''));
+        const again = document.getElementById('add-step-' + it.id);
+        if (again) again.focus();
+      };
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') { e.preventDefault(); save(); }
+        if (e.key === 'Escape') { ui.adding = null; render(); }
+      });
+      wrap.appendChild(h('div', { class: 'addrow' }, input, h('button', { class: 'btn primary', type: 'button', onclick: save }, 'Add')));
+    }
+    return wrap;
+  }
+
   function renderPriority(entry, date) {
     const it = entry.item;
     const body = h('div', { class: 'cat-body' });
+
+    body.appendChild(renderSteps(it, date));
 
     if (entry.logs.length) {
       body.appendChild(h('ul', { class: 'entries' }, entry.logs.map((l) => h('li', {},
@@ -317,10 +354,15 @@
     if (ui.adding === it.id) {
       body.appendChild(entryField(it.id, date, it.id));
     } else {
-      body.appendChild(h('button', {
-        class: 'add', type: 'button',
-        onclick: () => { ui.adding = it.id; render(); },
-      }, entry.done ? '+ add another' : '+ I did this'));
+      body.appendChild(h('div', { class: 'add-links' },
+        h('button', {
+          class: 'add', type: 'button',
+          onclick: () => { ui.adding = it.id; render(); },
+        }, entry.done ? '+ add another' : '+ I did this'),
+        ui.adding === 'step-' + it.id ? null : h('button', {
+          class: 'add quiet', type: 'button',
+          onclick: () => { ui.adding = 'step-' + it.id; render(); },
+        }, '+ step')));
     }
 
     return h('li', { class: 'cat ' + (entry.done ? 'done' : '') },

@@ -3054,49 +3054,53 @@ window.PRIORITY_SEED = {
         "id": "i_17z10c2hmx59dsnd",
         "title": "Seminary: lock in",
         "note": "Until it is done on December 8. Then AI and everything else.",
-        "areaId": "a_7fukniewmucyoq4w"
-      },
-      {
-        "id": "i_t5gsxk76mx71gj52",
-        "title": "Practice tests",
-        "note": "Two or three. Go through them and get corrected. Maybe a little ambitious.",
-        "areaId": "a_7fukniewmucyoq4w"
-      },
-      {
-        "id": "i_6xz6hqe7mx71gj52",
-        "title": "Paper: go through the annotations",
-        "note": "Adjust what I have so far.",
-        "areaId": "a_7fukniewmucyoq4w"
-      },
-      {
-        "id": "i_pyffdri4mx71gj52",
-        "title": "Paper: the doctrine of God part",
-        "note": "Go over it slightly and adjust it for the actual section.",
-        "areaId": "a_7fukniewmucyoq4w"
-      },
-      {
-        "id": "i_ixc4hlp8mx71gj52",
-        "title": "Fill in everything in Moodle",
-        "note": "Complete all of it. This one especially will feel good.",
-        "areaId": "a_7fukniewmucyoq4w"
-      },
-      {
-        "id": "i_euwg5wwxmx71gj52",
-        "title": "Hammer in vocab",
-        "note": "That would be excellent.",
-        "areaId": "a_7fukniewmucyoq4w"
+        "areaId": "a_7fukniewmucyoq4w",
+        "steps": [
+          {
+            "id": "t_u9ncfrq6mx71j6r2",
+            "title": "Practice tests",
+            "note": "Two or three. Go through them and get corrected. Maybe a little ambitious.",
+            "done": false
+          },
+          {
+            "id": "t_up9kir5hmx71j6r2",
+            "title": "Paper: go through the annotations",
+            "note": "Adjust what I have so far.",
+            "done": false
+          },
+          {
+            "id": "t_x24wliq6mx71j6r2",
+            "title": "Paper: adjust the doctrine of God section",
+            "note": "Go over it slightly and adjust it for the actual section.",
+            "done": false
+          },
+          {
+            "id": "t_rrexnq2mmx71j6r2",
+            "title": "Fill in everything in Moodle",
+            "note": "Complete all of it. This one especially will feel good.",
+            "done": false
+          },
+          {
+            "id": "t_igqa6zlxmx71j6r2",
+            "title": "Hammer in vocab",
+            "note": "That would be excellent.",
+            "done": false
+          }
+        ]
       },
       {
         "id": "i_twe3c6d6mx68qa0t",
         "title": "The work project",
         "note": "",
-        "areaId": "a_t4nwh5czmucyoq4w"
-      },
-      {
-        "id": "i_4cntw41omx71gj52",
-        "title": "Send the link to the social media group chat",
-        "note": "",
-        "areaId": "a_t4nwh5czmucyoq4w"
+        "areaId": "a_t4nwh5czmucyoq4w",
+        "steps": [
+          {
+            "id": "t_c3sjpt3cmx71j6r2",
+            "title": "Send the link to the social media group chat",
+            "note": "",
+            "done": false
+          }
+        ]
       },
       {
         "id": "i_w4gtbsikmvx7i7gp",

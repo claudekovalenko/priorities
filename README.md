@@ -19,6 +19,7 @@ Priorities are filed under categories in a fixed order. The default is **Faith, 
 - **Things you did that were not on the list** book under a category instead, and show up separately. Over time that is the clearest signal of what pulls you off plan.
 - **If a lower category gets attention while a higher one has nothing booked**, Today says so plainly. That is the whole point of the app.
 - **A day with no list** offers to build one from your usual list or from the last day you planned, rather than showing you nothing.
+- **A priority can hold steps**: smaller pieces of it, ticked off as they get done. Add one with "+ step" under any priority. A tick is not an entry, so it never counts as booking time against the priority.
 - **Weeks run Monday to Sunday.** A stretch shows under every day it covers, with how much of it is left.
 - **Untouched priorities** are listed at check-in time, so the evening review starts from what actually slipped.
 - **A place on the list is read as a share of that list**, not as a raw number, so a day of three priorities and a day of fourteen can be compared. Being last on a long list sits lower than being last on a short one.
@@ -82,7 +83,8 @@ When you change `styles.css`, `app.js`, or any other shell file, bump `CACHE` in
 ```
 tiers      ordered categories
 template   your usual list, used to seed a day
-plans      { "2026-09-21": [ { id, areaId, title, note } ] }   one list per day
+plans      { "2026-09-21": [ { id, areaId, title, note, steps? } ] }   one list per day
+steps      [ { id, title, note, done } ]                          under one priority
 horizons   { "week:2026-11-16" | "month:2026-11" | "year:2026": [ { id, areaId, title, note, done } ] }
 logs       { id, date, tierId, itemId | null, text, at }       itemId null = off the list
 reflections{ "2026-09-21": { tierScores, crowdedOut, note } }

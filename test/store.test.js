@@ -826,3 +826,58 @@ test('prepared stretches are offered when new or revised, and keep what was tick
   const ticked = S.updateHorizonItem(next, 'year:2026', S.horizonFor(next, 'year:2026')[0].id, { done: true });
   assert.deepEqual(S.horizonsDifferingFrom(ticked, theirs), [], 'ticking done is not a revision');
 });
+
+// ---- Steps under a priority ------------------------------------------------
+
+test('a priority holds steps that can be added, ticked, edited and removed', () => {
+  let s = planned(DAY);
+  const course = itemTitled(s, DAY, 'Coursework');
+  s = S.addStep(s, DAY, course.id, 'Practice tests', 'Two or three.');
+  s = S.addStep(s, DAY, course.id, 'Moodle', '');
+  s = S.addStep(s, DAY, course.id, '  ', '');
+  let steps = itemTitled(s, DAY, 'Coursework').steps;
+  assert.deepEqual(steps.map((x) => [x.title, x.note, x.done]), [['Practice tests', 'Two or three.', false], ['Moodle', '', false]]);
+
+  s = S.updateStep(s, DAY, course.id, steps[1].id, { done: true, title: 'Fill in Moodle' });
+  steps = itemTitled(s, DAY, 'Coursework').steps;
+  assert.deepEqual(steps.map((x) => [x.title, x.done]), [['Practice tests', false], ['Fill in Moodle', true]]);
+  assert.equal(S.daySummary(s, DAY).done, 0, 'a tick is not an entry');
+
+  s = S.removeStep(s, DAY, course.id, steps[0].id);
+  s = S.removeStep(s, DAY, course.id, steps[1].id);
+  assert.equal('steps' in itemTitled(s, DAY, 'Coursework'), false, 'no empty list is left behind');
+  assert.equal('steps' in itemTitled(s, DAY, 'Prayer'), false, 'items without steps carry none');
+});
+
+test('steps survive a round trip and copy onto a new day unticked', () => {
+  let s = planned(DAY);
+  const id = itemTitled(s, DAY, 'Coursework').id;
+  s = S.addStep(s, DAY, id, 'Vocab', '');
+  s = S.updateStep(s, DAY, id, itemTitled(s, DAY, 'Coursework').steps[0].id, { done: true });
+  assert.deepEqual(S.normalize(JSON.parse(JSON.stringify(s))).plans, s.plans);
+
+  s = S.seedPlanFromDate(s, NEXT, DAY);
+  const copied = itemTitled(s, NEXT, 'Coursework').steps;
+  assert.equal(copied.length, 1);
+  assert.equal(copied[0].done, false);
+  assert.notEqual(copied[0].id, itemTitled(s, DAY, 'Coursework').steps[0].id);
+});
+
+test('a revised day that adds steps is offered, and ticks carry over', () => {
+  let mine = planned(DAY);
+  const id = itemTitled(mine, DAY, 'Coursework').id;
+  mine = S.addStep(mine, DAY, id, 'Moodle', '');
+  mine = S.updateStep(mine, DAY, id, itemTitled(mine, DAY, 'Coursework').steps[0].id, { done: true });
+
+  const bundle = JSON.parse(JSON.stringify(mine));
+  const theirs = bundle.plans[DAY].find((it) => it.title === 'Coursework');
+  theirs.steps = [{ id: 'x1', title: 'Practice tests', note: '', done: false }, { id: 'x2', title: 'Moodle', note: '', done: false }];
+
+  assert.deepEqual(S.plansDifferingFrom(mine, bundle), [DAY]);
+  const next = S.replacePlanFrom(mine, bundle, DAY);
+  assert.deepEqual(itemTitled(next, DAY, 'Coursework').steps.map((x) => [x.title, x.done]),
+    [['Practice tests', false], ['Moodle', true]]);
+
+  const ticked = S.updateStep(next, DAY, id, 'x1', { done: true });
+  assert.deepEqual(S.plansDifferingFrom(ticked, bundle), [], 'ticking is not a revision');
+});

@@ -853,6 +853,12 @@ textarea::placeholder {
   .cat-body {
     margin-left: 0;
   }
+
+  /* Steps stay under the title they belong to, even when the rest of the
+     body runs full width. */
+  .steps-wrap {
+    margin-left: 36px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1420,4 +1426,85 @@ textarea::placeholder {
 
 .hz-item .ctl {
   padding-top: 4px;
+}
+
+/* ---- Steps under a priority -------------------------------------------- */
+
+.steps-count {
+  margin: 6px 0 0;
+  color: var(--faint);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.steps {
+  list-style: none;
+  margin: 6px 0 4px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.tick.small {
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  font-size: 11px;
+}
+
+.step-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.step-title {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.step-note {
+  color: var(--muted);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.steps li.done .step-title {
+  color: var(--muted);
+  text-decoration: line-through;
+  text-decoration-color: var(--faint);
+}
+
+.steps .del {
+  flex: none;
+  background: none;
+  border: none;
+  color: transparent;
+  padding: 0 2px;
+  font-size: 15px;
+  line-height: 1;
+}
+
+.steps li:hover .del,
+.steps li:focus-within .del {
+  color: var(--faint);
+}
+
+.add-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+}
+
+.add.quiet {
+  color: var(--faint);
 }
