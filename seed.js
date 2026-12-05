@@ -3164,25 +3164,61 @@ window.PRIORITY_SEED = {
         "id": "i_10byev5fmvx7i7gp",
         "title": "God",
         "note": "Number one.",
-        "areaId": "a_ni4h5dgymucyoq4w"
+        "areaId": "a_ni4h5dgymucyoq4w",
+        "steps": [
+          {
+            "id": "t_xdecn8a2mx9p74dg",
+            "title": "Prayer for my family",
+            "note": "",
+            "done": false
+          }
+        ]
       },
       {
         "id": "i_y7xz4mlfmx59dsnd",
         "title": "Seminary: lock in",
         "note": "Until it is done on December 8. Then AI and everything else.",
-        "areaId": "a_7fukniewmucyoq4w"
+        "areaId": "a_7fukniewmucyoq4w",
+        "steps": [
+          {
+            "id": "t_dy6gdhusmx9p74dg",
+            "title": "Study for the Greek final",
+            "note": "Maybe even more pressing than the rest.",
+            "done": false
+          }
+        ]
+      },
+      {
+        "id": "i_nz7agjzemx9p74dg",
+        "title": "Preparation for marriage",
+        "note": "Somehow.",
+        "areaId": "a_blg8d4dnmucyoq4w"
+      },
+      {
+        "id": "i_pr651jt1mw131jtn",
+        "title": "Find a home church in my area",
+        "note": "A great priority. Every day until I find one.",
+        "areaId": "a_d4q7ig0emucyoq4w",
+        "steps": [
+          {
+            "id": "t_dc0394n5mx9p74dg",
+            "title": "Figure out what crew I'm running with",
+            "note": "",
+            "done": false
+          }
+        ]
+      },
+      {
+        "id": "i_qripfs6amx9p74dg",
+        "title": "Financial situation",
+        "note": "",
+        "areaId": "a_9oaz1uz4muohzf1y"
       },
       {
         "id": "i_kiubco9vmvx7i7gp",
         "title": "Review goals and rhythms",
         "note": "Daily through the end of the year. A priority.",
         "areaId": null
-      },
-      {
-        "id": "i_pr651jt1mw131jtn",
-        "title": "Find a home church in my area",
-        "note": "A great priority. Every day until I find one.",
-        "areaId": "a_d4q7ig0emucyoq4w"
       },
       {
         "id": "i_uxux5vljmwbqz6a7",
@@ -3193,7 +3229,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_5ibze8q9mw130r11",
         "title": "Strength and muscle gain",
-        "note": "Eat well and hit my goals in a healthy way, each day. Daily through the end of the year.",
+        "note": "Health and muscle gain. Eat well and hit my goals in a healthy way.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
