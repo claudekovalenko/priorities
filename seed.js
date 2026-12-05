@@ -3247,6 +3247,18 @@ window.PRIORITY_SEED = {
         "areaId": "a_7fukniewmucyoq4w"
       },
       {
+        "id": "i_c9zo1uzqmxarco96",
+        "title": "Podcast",
+        "note": "Something I want to work on.",
+        "areaId": "a_t4nwh5czmucyoq4w"
+      },
+      {
+        "id": "i_ixsy8w14mwbqz6a7",
+        "title": "Purity",
+        "note": "For sure. Includes the digital cleanup.",
+        "areaId": null
+      },
+      {
         "id": "i_cfhdqfg3mvx7i7gp",
         "title": "Review goals and rhythms",
         "note": "Daily through the end of the year. A priority.",
@@ -3257,12 +3269,6 @@ window.PRIORITY_SEED = {
         "title": "Find a home church in my area",
         "note": "A great priority. Every day until I find one.",
         "areaId": "a_d4q7ig0emucyoq4w"
-      },
-      {
-        "id": "i_ixsy8w14mwbqz6a7",
-        "title": "Digital cleanup",
-        "note": "Continually, every day but Sunday, through the end of the year.",
-        "areaId": null
       },
       {
         "id": "i_gj7citcemw130r11",
