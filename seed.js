@@ -4139,6 +4139,13 @@ window.PRIORITY_SEED = {
         "done": false
       },
       {
+        "id": "h_my2dge77mxf19na8",
+        "title": "Set up my health for next year",
+        "note": "So it is ready to work at as a priority from January.",
+        "areaId": "a_6iees2memuenirlc",
+        "done": false
+      },
+      {
         "id": "h_lc4ynp2amx59dsnd",
         "title": "December break: think and plan",
         "note": "Plan all kinds of stuff once seminary is finished.",
@@ -4197,6 +4204,15 @@ window.PRIORITY_SEED = {
         "id": "h_0w1cagptmwkg2qho",
         "title": "Strength and muscle gain",
         "note": "Eat well and hit my goals in a healthy way, each day.",
+        "areaId": "a_6iees2memuenirlc",
+        "done": false
+      }
+    ],
+    "year:2027": [
+      {
+        "id": "h_6f60xvovmxf19na8",
+        "title": "Support my health",
+        "note": "Set it up and work at it as a priority all year.",
         "areaId": "a_6iees2memuenirlc",
         "done": false
       }

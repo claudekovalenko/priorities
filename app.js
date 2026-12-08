@@ -591,10 +591,12 @@
       ? 'What matters for ' + (key === S.weekKey(from) ? 'the rest of this week' : 'that week') + ', Monday to Sunday. ' + horizonReach(key, from) + '.'
       : span.kind === 'month'
         ? 'What matters for ' + (key === S.monthKey(from) ? 'the rest of ' : 'all of ') + horizonName(key, from) + '. ' + horizonReach(key, from) + '.'
-        : 'What matters from now to the end of the year. ' + horizonReach(key, from) + '.';
+        : key === S.yearKey(from)
+          ? 'What matters from now to the end of the year. ' + horizonReach(key, from) + '.'
+          : 'What matters for all of ' + horizonName(key, from) + '. It starts ' + fmtShort(span.from) + '.';
 
     const section = h('div', { class: 'section' },
-      h('h2', { text: span.kind === 'year' ? 'Rest of ' + horizonName(key, from) : horizonName(key, from) }),
+      h('h2', { text: key === S.yearKey(from) ? 'Rest of ' + horizonName(key, from) : horizonName(key, from) }),
       h('p', { class: 'lede', text: lede + ' In order, and they show under each day they cover.' }));
 
     const list = h('ol', { class: 'plan-list' }, items.map((it, i) => {

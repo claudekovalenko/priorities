@@ -630,13 +630,13 @@
   }
 
   // The stretches worth planning from a given day: this week and the three
-  // after it, this month and the next, and this year.
+  // after it, this month and the next, and this year and the next.
   function horizonKeysFrom(date) {
     const thisMonth = monthKey(date);
     const [y, m] = date.split('-').map(Number);
     const nextMonth = monthKey(dateKey(new Date(y, m, 1)));
     const weeks = [0, 1, 2, 3].map((i) => weekKey(shiftDateKey(weekStart(date), i * 7)));
-    return { week: weeks, month: [thisMonth, nextMonth], year: [yearKey(date)] };
+    return { week: weeks, month: [thisMonth, nextMonth], year: [yearKey(date), 'year:' + (Number(date.slice(0, 4)) + 1)] };
   }
 
   // The stretches a given day falls inside, narrowest first.
