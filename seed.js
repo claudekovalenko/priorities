@@ -3317,6 +3317,36 @@ window.PRIORITY_SEED = {
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
+        "id": "i_hfdxycj9mxe8fjin",
+        "title": "Marriage prep",
+        "note": "Prepping for my marriage.",
+        "areaId": "a_blg8d4dnmucyoq4w"
+      },
+      {
+        "id": "i_cu9enulgmwbqz6a7",
+        "title": "Purity",
+        "note": "Up there. Includes the digital cleanup.",
+        "areaId": null
+      },
+      {
+        "id": "i_3izp7xjomxe8fjin",
+        "title": "Family",
+        "note": "",
+        "areaId": "a_i440wh9vmucyoq4w"
+      },
+      {
+        "id": "i_egphnl9rmxe8fjin",
+        "title": "Finances",
+        "note": "",
+        "areaId": "a_9oaz1uz4muohzf1y"
+      },
+      {
+        "id": "i_8ljfjnd4mw130r11",
+        "title": "Strength and muscle gain",
+        "note": "My health. Eat well and hit my goals in a healthy way.",
+        "areaId": "a_6iees2memuenirlc"
+      },
+      {
         "id": "i_gfyu4asfmx59dsnd",
         "title": "Seminary: lock in",
         "note": "Until it is done on December 8. Then AI and everything else.",
@@ -3333,18 +3363,6 @@ window.PRIORITY_SEED = {
         "title": "Find a home church in my area",
         "note": "A great priority. Every day until I find one.",
         "areaId": "a_d4q7ig0emucyoq4w"
-      },
-      {
-        "id": "i_cu9enulgmwbqz6a7",
-        "title": "Digital cleanup",
-        "note": "Continually, every day but Sunday, through the end of the year.",
-        "areaId": null
-      },
-      {
-        "id": "i_8ljfjnd4mw130r11",
-        "title": "Strength and muscle gain",
-        "note": "Eat well and hit my goals in a healthy way, each day. Daily through the end of the year.",
-        "areaId": "a_6iees2memuenirlc"
       }
     ],
     "2026-12-08": [
