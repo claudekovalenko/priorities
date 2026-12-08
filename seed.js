@@ -4153,6 +4153,36 @@ window.PRIORITY_SEED = {
         "done": false
       }
     ],
+    "month:2027-01": [
+      {
+        "id": "h_o6jckftzmxf2wvjs",
+        "title": "Social media",
+        "note": "Preaching through books, and the Counsel of Many podcast.",
+        "areaId": "a_d4q7ig0emucyoq4w",
+        "done": false
+      },
+      {
+        "id": "h_ck6q6wivmxf2wvjs",
+        "title": "Invest in the local church",
+        "note": "",
+        "areaId": "a_d4q7ig0emucyoq4w",
+        "done": false
+      },
+      {
+        "id": "h_xwpmlpuamxf2wvjs",
+        "title": "Individual discipleship",
+        "note": "",
+        "areaId": "a_d4q7ig0emucyoq4w",
+        "done": false
+      },
+      {
+        "id": "h_uhcpvu7nmxf2wvjs",
+        "title": "Relationships with influencers",
+        "note": "Develop them and keep in contact, even when it feels weird.",
+        "areaId": null,
+        "done": false
+      }
+    ],
     "week:2026-11-30": [
       {
         "id": "h_9et9bpxnmx59dsnd",
