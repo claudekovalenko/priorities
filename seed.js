@@ -4125,6 +4125,13 @@ window.PRIORITY_SEED = {
   "horizons": {
     "month:2026-12": [
       {
+        "id": "h_my2dge77mxf19na8",
+        "title": "Support my health",
+        "note": "Get things done on it this year, not just set it up. Then carry it into next year.",
+        "areaId": "a_6iees2memuenirlc",
+        "done": false
+      },
+      {
         "id": "h_gfs4oqu1mx59dsnd",
         "title": "Finish seminary strong",
         "note": "Done December 8.",
@@ -4136,13 +4143,6 @@ window.PRIORITY_SEED = {
         "title": "AI work",
         "note": "After seminary is done.",
         "areaId": "a_t4nwh5czmucyoq4w",
-        "done": false
-      },
-      {
-        "id": "h_my2dge77mxf19na8",
-        "title": "Set up my health for next year",
-        "note": "So it is ready to work at as a priority from January.",
-        "areaId": "a_6iees2memuenirlc",
         "done": false
       },
       {
@@ -4212,7 +4212,7 @@ window.PRIORITY_SEED = {
       {
         "id": "h_6f60xvovmxf19na8",
         "title": "Support my health",
-        "note": "Set it up and work at it as a priority all year.",
+        "note": "Carried in from this year. Keep working at it as a priority.",
         "areaId": "a_6iees2memuenirlc",
         "done": false
       }
