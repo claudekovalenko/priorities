@@ -3546,9 +3546,15 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_7gohcrjamxjod310",
-        "title": "Process the marriage stuff",
-        "note": "",
+        "title": "Marriage",
+        "note": "Really big on my heart. Process through it.",
         "areaId": "a_blg8d4dnmucyoq4w"
+      },
+      {
+        "id": "i_4xydd33kmxkzq1vg",
+        "title": "Plan the upcoming year",
+        "note": "Start planning 2027. Knowledge is high up on it.",
+        "areaId": null
       },
       {
         "id": "i_khq93xvqmxjod310",
@@ -4553,6 +4559,15 @@ window.PRIORITY_SEED = {
         "title": "Schoolwork",
         "note": "Stay on top of reading and Greek.",
         "areaId": "a_7fukniewmucyoq4w",
+        "done": false
+      }
+    ],
+    "year:2027": [
+      {
+        "id": "h_4tyfii33mxkzq1vg",
+        "title": "Grow in knowledge",
+        "note": "High up for the year. Several things within it, still to name.",
+        "areaId": null,
         "done": false
       }
     ]

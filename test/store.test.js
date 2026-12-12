@@ -756,7 +756,8 @@ test('from any day, four weeks, two months and the year are open to plan', () =>
   const k = S.horizonKeysFrom('2026-12-20');
   assert.deepEqual(k.week, ['week:2026-12-14', 'week:2026-12-21', 'week:2026-12-28', 'week:2027-01-04']);
   assert.deepEqual(k.month, ['month:2026-12', 'month:2027-01'], 'next month crosses the year');
-  assert.deepEqual(k.year, ['year:2026']);
+  assert.deepEqual(k.year, ['year:2026', 'year:2027'], 'December can plan next year');
+  assert.deepEqual(S.horizonKeysFrom('2026-11-20').year, ['year:2026'], 'before December, only this year');
   assert.deepEqual(k.long, ['long']);
   assert.deepEqual(S.horizonsCovering('2026-11-17'), ['week:2026-11-16', 'month:2026-11', 'year:2026']);
 });

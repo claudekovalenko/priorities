@@ -554,11 +554,13 @@
       : span.kind === 'month'
         ? 'What matters for ' + (key === S.monthKey(from) ? 'the rest of ' : 'all of ') + horizonName(key, from) + '. ' + horizonReach(key, from) + '.'
         : span.kind === 'year'
-          ? 'What matters from now to the end of the year. ' + horizonReach(key, from) + '.'
+          ? (key === S.yearKey(from)
+            ? 'What matters from now to the end of the year. ' + horizonReach(key, from) + '.'
+            : 'What matters for all of ' + horizonName(key, from) + ', planned ahead. ' + horizonReach(key, from) + '.')
           : 'What runs past this year: the five and ten year goals. They show on Focus, not under each day.';
 
     const section = h('div', { class: 'section' },
-      h('h2', { text: span.kind === 'year' ? 'Rest of ' + horizonName(key, from) : horizonName(key, from) }),
+      h('h2', { text: span.kind === 'year' && key === S.yearKey(from) ? 'Rest of ' + horizonName(key, from) : horizonName(key, from) }),
       h('p', { class: 'lede', text: span.kind === 'long' ? lede : lede + ' In order, and they show under each day they cover.' }));
 
     const list = h('ol', { class: 'plan-list' }, items.map((it, i) => {
@@ -613,7 +615,10 @@
     const shown = [thisMonth];
     // Near the end of a month, next month is close enough to keep in view.
     if (daysLeft(from, S.horizonSpan(thisMonth).to) <= 7 && S.horizonFor(state, nextMonth).length) shown.push(nextMonth);
-    shown.push(keys.year[0], keys.long[0]);
+    shown.push(keys.year[0]);
+    // In December, next year is worth keeping in view once it has anything.
+    if (keys.year[1] && S.horizonFor(state, keys.year[1]).length) shown.push(keys.year[1]);
+    shown.push(keys.long[0]);
     const peers = shown.flatMap((k) => S.horizonFor(state, k).filter((it) => !it.done));
 
     const wrap = h('div', {});
@@ -638,7 +643,7 @@
       const span = S.horizonSpan(key);
       const items = S.horizonFor(state, key);
       const name = horizonName(key, from);
-      const title = span.kind === 'year' ? 'Rest of ' + name
+      const title = span.kind === 'year' ? (key === keys.year[0] ? 'Rest of ' + name : 'Next year · ' + name)
         : span.kind === 'month' && key === thisMonth ? 'This month · ' + name
           : span.kind === 'month' ? 'Next month · ' + name
             : name;
