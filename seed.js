@@ -4491,6 +4491,13 @@ window.PRIORITY_SEED = {
         "note": "The most important part. Set up cooking in bulk at home for the week.",
         "areaId": "a_6iees2memuenirlc",
         "done": false
+      },
+      {
+        "id": "h_tiigp0rlmxl0ljkc",
+        "title": "Find my balance of connection and time alone",
+        "note": "How much connection I need, and how much time alone I can have and still be emotionally okay. Keep saying no to random hangouts while getting my fair share of connection. Social media makes me feel I need people more, so stay off it. Hinge makes me crazy.",
+        "areaId": "a_2f6pma6bmus4b33l",
+        "done": false
       }
     ],
     "long": [
@@ -4646,6 +4653,13 @@ window.PRIORITY_SEED = {
         "note": "",
         "areaId": "a_d4q7ig0emucyoq4w",
         "done": false
+      },
+      {
+        "id": "h_sj8wss65mxl0ljkc",
+        "title": "Keep a healthy balance of connection and time alone",
+        "note": "Be strategic: say no to random hangouts, get my fair share of connection, stay off what makes me feel I need more.",
+        "areaId": "a_2f6pma6bmus4b33l",
+        "done": false
       }
     ],
     "week:2026-12-14": [
@@ -4655,6 +4669,13 @@ window.PRIORITY_SEED = {
         "note": "Cook in bulk at home.",
         "areaId": "a_6iees2memuenirlc",
         "done": false
+      },
+      {
+        "id": "h_0e079kq5mxl0ljkc",
+        "title": "Notice connection and time alone each night",
+        "note": "In the evening check-in note: how much time with people, how much alone, and how I felt. Look for the balance.",
+        "areaId": "a_2f6pma6bmus4b33l",
+        "done": false
       }
     ],
     "week:2026-12-21": [
@@ -4663,6 +4684,13 @@ window.PRIORITY_SEED = {
         "title": "Meal prep for the week",
         "note": "Cook in bulk at home.",
         "areaId": "a_6iees2memuenirlc",
+        "done": false
+      },
+      {
+        "id": "h_ztltotu3mxl0ljkc",
+        "title": "Notice connection and time alone each night",
+        "note": "In the evening check-in note: how much time with people, how much alone, and how I felt. Look for the balance.",
+        "areaId": "a_2f6pma6bmus4b33l",
         "done": false
       }
     ],
