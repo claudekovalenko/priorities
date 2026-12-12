@@ -4564,10 +4564,59 @@ window.PRIORITY_SEED = {
     ],
     "year:2027": [
       {
+        "id": "h_xyzi4ua4mxkzsbxh",
+        "title": "Financial preparation for marriage",
+        "note": "AI development, support raising, and ultimately real estate investment.",
+        "areaId": "a_blg8d4dnmucyoq4w",
+        "done": false
+      },
+      {
         "id": "h_4tyfii33mxkzq1vg",
         "title": "Grow in knowledge",
         "note": "High up for the year. Several things within it, still to name.",
         "areaId": null,
+        "done": false
+      },
+      {
+        "id": "h_pg3digg0mxkzsbxh",
+        "title": "Find a church I feel settled and plugged into",
+        "note": "",
+        "areaId": "a_d4q7ig0emucyoq4w",
+        "done": false
+      },
+      {
+        "id": "h_vdqa2ucjmxkzsbxh",
+        "title": "Weekly teaching series on Instagram",
+        "note": "Once a week or so. The step toward preaching through a book online.",
+        "areaId": "a_t4nwh5czmucyoq4w",
+        "done": false
+      },
+      {
+        "id": "h_97zkpjormxkzsbxh",
+        "title": "Podcast",
+        "note": "I really enjoy it, even if it is for no one yet.",
+        "areaId": "a_t4nwh5czmucyoq4w",
+        "done": false
+      },
+      {
+        "id": "h_vedncx0amxkzsbxh",
+        "title": "Teaching at the church",
+        "note": "",
+        "areaId": "a_d4q7ig0emucyoq4w",
+        "done": false
+      },
+      {
+        "id": "h_p6258wswmxkzsbxh",
+        "title": "Disciple-making capacity",
+        "note": "Build some way to be making disciples.",
+        "areaId": "a_d4q7ig0emucyoq4w",
+        "done": false
+      },
+      {
+        "id": "h_pcsotxn3mxkzsbxh",
+        "title": "Big push toward revival",
+        "note": "",
+        "areaId": "a_d4q7ig0emucyoq4w",
         "done": false
       }
     ]
