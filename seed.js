@@ -3602,8 +3602,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_6bbmchubmw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -3646,8 +3646,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_3u68be7omw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -3690,8 +3690,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_1ca9dbyxmw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -3734,8 +3734,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_ofmedwufmw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -3778,8 +3778,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_fkw726qlmw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -3822,8 +3822,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_wwcqsmzfmw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -3866,8 +3866,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_m2y2f0l6mw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -3904,8 +3904,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_dpyim4msmw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -3948,8 +3948,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_sfoegjxymw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -3992,8 +3992,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_f4q11zn1mw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -4036,8 +4036,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_ilg6b7jqmw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -4080,8 +4080,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_1khcutmmmw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -4124,8 +4124,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_s620ve0xmw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -4168,8 +4168,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_26nlaf8umw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -4206,8 +4206,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_ovzngdqemw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -4250,8 +4250,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_wy4jjopsmw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -4294,8 +4294,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_kj8dxsadmw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -4338,8 +4338,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_pryar4hrmw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ],
@@ -4382,8 +4382,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "i_8p6zfksfmw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
+        "title": "Health and strength",
+        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
       }
     ]
@@ -4427,8 +4427,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "h_0w1cagptmwkg2qho",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way, each day.",
+        "title": "Health and strength",
+        "note": "Discipline with my health. The food situation matters most: cook in bulk at home, prepped for the week. Go to the dentist, get blood drawn again, and keep gaining strength and muscle.",
         "areaId": "a_6iees2memuenirlc",
         "done": false
       },
@@ -4470,6 +4470,27 @@ window.PRIORITY_SEED = {
         "note": "Find out whether I can do missionary work, and how my online footprint affects it. Either way, prepare myself for it.",
         "areaId": "a_2f6pma6bmus4b33l",
         "done": false
+      },
+      {
+        "id": "h_uy82q2rtmxkzuamr",
+        "title": "Go to the dentist",
+        "note": "Book it.",
+        "areaId": "a_6iees2memuenirlc",
+        "done": false
+      },
+      {
+        "id": "h_yfzyyiwimxkzuamr",
+        "title": "Get blood drawn again",
+        "note": "",
+        "areaId": "a_6iees2memuenirlc",
+        "done": false
+      },
+      {
+        "id": "h_xczdv5kxmxkzuamr",
+        "title": "Figure out the food situation",
+        "note": "The most important part. Set up cooking in bulk at home for the week.",
+        "areaId": "a_6iees2memuenirlc",
+        "done": false
       }
     ],
     "long": [
@@ -4489,8 +4510,8 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "h_3j29nf38mwv9qa4q",
-        "title": "Gain strength well",
-        "note": "For the future, not just this year: build strength that lasts, in a healthy way.",
+        "title": "Health and strength",
+        "note": "For the future, not just this year: lasting health and strength, built with discipline.",
         "areaId": "a_6iees2memuenirlc",
         "done": false
       }
@@ -4578,6 +4599,13 @@ window.PRIORITY_SEED = {
         "done": false
       },
       {
+        "id": "h_8ll36088mxkzuamr",
+        "title": "Health and strength",
+        "note": "Discipline with my health. The food situation matters most: cook in bulk at home, prepped for the week. Go to the dentist, get blood drawn again, and keep gaining strength and muscle.",
+        "areaId": "a_6iees2memuenirlc",
+        "done": false
+      },
+      {
         "id": "h_pg3digg0mxkzsbxh",
         "title": "Find a church I feel settled and plugged into",
         "note": "",
@@ -4617,6 +4645,33 @@ window.PRIORITY_SEED = {
         "title": "Big push toward revival",
         "note": "",
         "areaId": "a_d4q7ig0emucyoq4w",
+        "done": false
+      }
+    ],
+    "week:2026-12-14": [
+      {
+        "id": "h_3wzohq2smxkzuamr",
+        "title": "Meal prep for the week",
+        "note": "Cook in bulk at home.",
+        "areaId": "a_6iees2memuenirlc",
+        "done": false
+      }
+    ],
+    "week:2026-12-21": [
+      {
+        "id": "h_w7qd11u9mxkzuamr",
+        "title": "Meal prep for the week",
+        "note": "Cook in bulk at home.",
+        "areaId": "a_6iees2memuenirlc",
+        "done": false
+      }
+    ],
+    "week:2026-12-28": [
+      {
+        "id": "h_oqzg1h1jmxkzuamr",
+        "title": "Meal prep for the week",
+        "note": "Cook in bulk at home.",
+        "areaId": "a_6iees2memuenirlc",
         "done": false
       }
     ]
