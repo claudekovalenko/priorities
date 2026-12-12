@@ -3540,45 +3540,27 @@ window.PRIORITY_SEED = {
     "2026-12-12": [
       {
         "id": "i_ue2i6l2vmvx7i7gp",
-        "title": "God",
-        "note": "Number one.",
+        "title": "Time with the Lord",
+        "note": "First thing.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
-        "id": "i_mq85kwq4mvx7i7gp",
-        "title": "Review goals and rhythms",
-        "note": "Daily through the end of the year. A priority.",
+        "id": "i_7gohcrjamxjod310",
+        "title": "Process the marriage stuff",
+        "note": "",
+        "areaId": "a_blg8d4dnmucyoq4w"
+      },
+      {
+        "id": "i_khq93xvqmxjod310",
+        "title": "Rest and chill",
+        "note": "Enjoy it.",
         "areaId": null
       },
       {
-        "id": "i_p4ooqi7zmw131jtn",
-        "title": "Figure out church",
-        "note": "Make a step toward my home church today.",
+        "id": "i_u3eqxul8mxjod310",
+        "title": "Revival",
+        "note": "The whole revival thing I want to focus on.",
         "areaId": "a_d4q7ig0emucyoq4w"
-      },
-      {
-        "id": "i_gkcjs3sfmwtpr7s4",
-        "title": "Get ready to preach online",
-        "note": "Purity readiness, and what my footprint needs.",
-        "areaId": "a_t4nwh5czmucyoq4w"
-      },
-      {
-        "id": "i_qgf118wkmwvf8of9",
-        "title": "Build relationship with my family",
-        "note": "A step toward relationship with them.",
-        "areaId": "a_i440wh9vmucyoq4w"
-      },
-      {
-        "id": "i_aw3gli30mwbqz6a7",
-        "title": "Digital cleanup",
-        "note": "Continually, every day but Sunday, through the end of the year.",
-        "areaId": null
-      },
-      {
-        "id": "i_l28zi4h6mw130r11",
-        "title": "Gain strength well",
-        "note": "Be healthy: eat well and hit my strength goals in a healthy way.",
-        "areaId": "a_6iees2memuenirlc"
       }
     ],
     "2026-12-13": [
