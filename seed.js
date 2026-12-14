@@ -4676,6 +4676,27 @@ window.PRIORITY_SEED = {
         "note": "In the evening check-in note: how much time with people, how much alone, and how I felt. Look for the balance.",
         "areaId": "a_2f6pma6bmus4b33l",
         "done": false
+      },
+      {
+        "id": "h_bpf3wzwcmxmk5d8u",
+        "title": "Mall trip",
+        "note": "Phone update, clothes shopping, glasses shopping.",
+        "areaId": "a_vban11q9mucyoq4w",
+        "done": false
+      },
+      {
+        "id": "h_px7i6ig8mxmk5d8u",
+        "title": "Set up the Apple Developer account",
+        "note": "Get the phone updated, then figure out the new account so I can log in.",
+        "areaId": "a_t4nwh5czmucyoq4w",
+        "done": false
+      },
+      {
+        "id": "h_92pgahe8mxmk5d8u",
+        "title": "Get a haircut",
+        "note": "",
+        "areaId": "a_vban11q9mucyoq4w",
+        "done": false
       }
     ],
     "week:2026-12-21": [
