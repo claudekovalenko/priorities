@@ -3627,6 +3627,18 @@ window.PRIORITY_SEED = {
         "areaId": "a_d4q7ig0emucyoq4w"
       },
       {
+        "id": "i_krhfcyt0mxnpes9c",
+        "title": "Digital cleanup",
+        "note": "At least some time on it.",
+        "areaId": null
+      },
+      {
+        "id": "i_wce4ol51mxnpes9c",
+        "title": "Dabble in the other AI stuff",
+        "note": "After the digital cleanup.",
+        "areaId": "a_t4nwh5czmucyoq4w"
+      },
+      {
         "id": "i_zss46za7mxnoec6u",
         "title": "Keep today open and chill",
         "note": "Say no a lot. Time for me.",
