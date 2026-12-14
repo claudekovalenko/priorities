@@ -3637,7 +3637,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_ekzobmo0mvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -3681,7 +3681,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_fyov83p9mvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -3725,7 +3725,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_qwfaswq2mvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -3769,7 +3769,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_7v4dqr58mvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -3813,7 +3813,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_285q9ldpmvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -3857,7 +3857,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_lmxsuczdmvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -3895,7 +3895,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_kydmdwemmvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -3939,7 +3939,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_pldveogemvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -3983,7 +3983,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_72dtdhcymvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -4027,7 +4027,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_i9t8z856mvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -4071,7 +4071,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_flfq1gptmvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -4115,7 +4115,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_ejdle1rkmvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -4159,7 +4159,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_fxmlxc6vmvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -4197,7 +4197,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_i9i7w5wvmvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -4241,7 +4241,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_hqwtwr2qmvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -4285,7 +4285,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_pcjdlfwqmvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -4329,7 +4329,7 @@ window.PRIORITY_SEED = {
       {
         "id": "i_rzfertvdmvx7i7gp",
         "title": "God",
-        "note": "Number one.",
+        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
@@ -4573,6 +4573,13 @@ window.PRIORITY_SEED = {
       }
     ],
     "year:2027": [
+      {
+        "id": "h_9dxf3ws9mxnorqt8",
+        "title": "Grow in prayer and the Word",
+        "note": "More prayer time and more time in the Word, mornings and evenings. Steady, not aggressive.",
+        "areaId": "a_ni4h5dgymucyoq4w",
+        "done": false
+      },
       {
         "id": "h_xyzi4ua4mxkzsbxh",
         "title": "Financial preparation for marriage",
