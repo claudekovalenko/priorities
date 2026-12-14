@@ -4440,6 +4440,13 @@ window.PRIORITY_SEED = {
     ],
     "month:2026-12": [
       {
+        "id": "h_tiigp0rlmxl0ljkc",
+        "title": "Find my gradient of time alone and time with others",
+        "note": "Not one number: how much time alone I can have and still be emotionally okay, and how much I need to be around others, and what shifts it. Keep saying no to random hangouts while getting my fair share of connection. Social media makes me feel I need people more, so stay off it. Hinge makes me crazy.",
+        "areaId": "a_2f6pma6bmus4b33l",
+        "done": false
+      },
+      {
         "id": "h_qy1g46wimwo69rsh",
         "title": "Get ready to preach online",
         "note": "Two questions to settle. 1. Am I prepared from a purity standpoint? 2. With the footprint I have, do I need more time off, and what do I need to do to be eligible to create Christian content? David Laddie promoting Ivan, making Gen Z biblically literate, feels like a sign.",
@@ -4472,13 +4479,6 @@ window.PRIORITY_SEED = {
         "title": "Figure out the food situation",
         "note": "The most important part. Set up cooking in bulk at home for the week.",
         "areaId": "a_6iees2memuenirlc",
-        "done": false
-      },
-      {
-        "id": "h_tiigp0rlmxl0ljkc",
-        "title": "Find my balance of connection and time alone",
-        "note": "How much connection I need, and how much time alone I can have and still be emotionally okay. Keep saying no to random hangouts while getting my fair share of connection. Social media makes me feel I need people more, so stay off it. Hinge makes me crazy.",
-        "areaId": "a_2f6pma6bmus4b33l",
         "done": false
       }
     ],
