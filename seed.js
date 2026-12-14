@@ -3610,45 +3610,21 @@ window.PRIORITY_SEED = {
     "2026-12-14": [
       {
         "id": "i_zvcubi68mvx7i7gp",
-        "title": "God",
+        "title": "The Lord",
         "note": "Number one.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
-        "id": "i_hx6ms88pmvx7i7gp",
-        "title": "Review goals and rhythms",
-        "note": "Daily through the end of the year. A priority.",
+        "id": "i_nvbsht6imxnoec6u",
+        "title": "Marriage: look at the code",
+        "note": "At least look at it (AI development, for financial preparation). And look at what leaving California takes: we know we have to leave.",
+        "areaId": "a_blg8d4dnmucyoq4w"
+      },
+      {
+        "id": "i_zss46za7mxnoec6u",
+        "title": "Keep today open and chill",
+        "note": "Say no a lot. Time for me.",
         "areaId": null
-      },
-      {
-        "id": "i_px9ubk40mw131jtn",
-        "title": "Figure out church",
-        "note": "Make a step toward my home church today.",
-        "areaId": "a_d4q7ig0emucyoq4w"
-      },
-      {
-        "id": "i_xth9jkh2mwtpr7s4",
-        "title": "Get ready to preach online",
-        "note": "Purity readiness, and what my footprint needs.",
-        "areaId": "a_t4nwh5czmucyoq4w"
-      },
-      {
-        "id": "i_o5zqkqecmwvf8of9",
-        "title": "Build relationship with my family",
-        "note": "A step toward relationship with them.",
-        "areaId": "a_i440wh9vmucyoq4w"
-      },
-      {
-        "id": "i_qvvgx5drmwbqz6a7",
-        "title": "Digital cleanup",
-        "note": "Continually, every day but Sunday, through the end of the year.",
-        "areaId": null
-      },
-      {
-        "id": "i_3u68be7omw130r11",
-        "title": "Health and strength",
-        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
-        "areaId": "a_6iees2memuenirlc"
       }
     ],
     "2026-12-15": [
