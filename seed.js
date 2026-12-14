@@ -3621,6 +3621,12 @@ window.PRIORITY_SEED = {
         "areaId": "a_blg8d4dnmucyoq4w"
       },
       {
+        "id": "i_xzhwbomcmxnolxk8",
+        "title": "Figure out church",
+        "note": "Church search. Being rooted in a community matters to me.",
+        "areaId": "a_d4q7ig0emucyoq4w"
+      },
+      {
         "id": "i_zss46za7mxnoec6u",
         "title": "Keep today open and chill",
         "note": "Say no a lot. Time for me.",
@@ -4591,7 +4597,7 @@ window.PRIORITY_SEED = {
       {
         "id": "h_pg3digg0mxkzsbxh",
         "title": "Find a church I feel settled and plugged into",
-        "note": "",
+        "note": "Rooted in a community, not just attending.",
         "areaId": "a_d4q7ig0emucyoq4w",
         "done": false
       },
