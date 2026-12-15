@@ -3687,6 +3687,12 @@ window.PRIORITY_SEED = {
         "title": "Health and strength",
         "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
+      },
+      {
+        "id": "i_zc7q7lwnmxnzp13t",
+        "title": "Work out my AI strategy",
+        "note": "What it looks like specifically: what I am pursuing, and what I am doing.",
+        "areaId": "a_t4nwh5czmucyoq4w"
       }
     ],
     "2026-12-16": [
@@ -4697,6 +4703,13 @@ window.PRIORITY_SEED = {
         "title": "Get a haircut",
         "note": "",
         "areaId": "a_vban11q9mucyoq4w",
+        "done": false
+      },
+      {
+        "id": "h_8t10anyzmxnzp13t",
+        "title": "Work out my AI strategy",
+        "note": "What it looks like specifically: what I am pursuing, and what I am doing.",
+        "areaId": "a_t4nwh5czmucyoq4w",
         "done": false
       }
     ],
