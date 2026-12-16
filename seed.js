@@ -3698,45 +3698,57 @@ window.PRIORITY_SEED = {
     "2026-12-16": [
       {
         "id": "i_fyov83p9mvx7i7gp",
-        "title": "God",
+        "title": "The Lord",
         "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
-        "id": "i_6as4a0w5mvx7i7gp",
-        "title": "Review goals and rhythms",
-        "note": "Daily through the end of the year. A priority.",
-        "areaId": null
+        "id": "i_fwpnhj09mxps89lf",
+        "title": "Marriage",
+        "note": "",
+        "areaId": "a_blg8d4dnmucyoq4w"
       },
       {
-        "id": "i_xjb4qt0amw131jtn",
-        "title": "Figure out church",
-        "note": "Make a step toward my home church today.",
+        "id": "i_uptam2jlmxps89lf",
+        "title": "Revival in Los Angeles",
+        "note": "",
         "areaId": "a_d4q7ig0emucyoq4w"
       },
       {
-        "id": "i_g8khld2fmwtpr7s4",
-        "title": "Get ready to preach online",
-        "note": "Purity readiness, and what my footprint needs.",
-        "areaId": "a_t4nwh5czmucyoq4w"
+        "id": "i_n1bxv49ymxps89lf",
+        "title": "Money",
+        "note": "",
+        "areaId": "a_9oaz1uz4muohzf1y"
       },
       {
-        "id": "i_1yzyv5wqmwvf8of9",
-        "title": "Build relationship with my family",
-        "note": "A step toward relationship with them.",
+        "id": "i_7o3dmwegmxps89lf",
+        "title": "Seminary preparedness",
+        "note": "",
+        "areaId": "a_7fukniewmucyoq4w"
+      },
+      {
+        "id": "i_su75mt6rmxps89lf",
+        "title": "Build out the vision",
+        "note": "What I am seeing: me leading this room, with these people.",
+        "areaId": "a_d4q7ig0emucyoq4w"
+      },
+      {
+        "id": "i_w80s26iwmxps89lf",
+        "title": "Family and extended family",
+        "note": "Planning for it.",
         "areaId": "a_i440wh9vmucyoq4w"
       },
       {
-        "id": "i_7ilqxmpzmwbqz6a7",
-        "title": "Digital cleanup",
-        "note": "Continually, every day but Sunday, through the end of the year.",
-        "areaId": null
+        "id": "i_l36bnnbemxps89lf",
+        "title": "Plan the Hawaii trip",
+        "note": "",
+        "areaId": "a_vban11q9mucyoq4w"
       },
       {
-        "id": "i_ofmedwufmw130r11",
-        "title": "Health and strength",
-        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
-        "areaId": "a_6iees2memuenirlc"
+        "id": "i_az1rpbz1mxps89lf",
+        "title": "Send my updates to Ryan",
+        "note": "Thinking about it.",
+        "areaId": null
       }
     ],
     "2026-12-17": [
