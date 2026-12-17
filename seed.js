@@ -3781,6 +3781,12 @@ window.PRIORITY_SEED = {
         "title": "Think about family",
         "note": "",
         "areaId": "a_i440wh9vmucyoq4w"
+      },
+      {
+        "id": "i_r7uhwfgqmxs76u1a",
+        "title": "Health and strength",
+        "note": "Health and muscle development.",
+        "areaId": "a_6iees2memuenirlc"
       }
     ],
     "2026-12-18": [
