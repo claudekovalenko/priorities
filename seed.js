@@ -3759,40 +3759,28 @@ window.PRIORITY_SEED = {
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
-        "id": "i_k4mojjmsmvx7i7gp",
-        "title": "Review goals and rhythms",
-        "note": "Daily through the end of the year. A priority.",
-        "areaId": null
+        "id": "i_qtg9o3n0mxs76j28",
+        "title": "Marriage",
+        "note": "",
+        "areaId": "a_blg8d4dnmucyoq4w"
       },
       {
-        "id": "i_9gw53085mw131jtn",
-        "title": "Figure out church",
-        "note": "Make a step toward my home church today.",
+        "id": "i_c8dzsxzsmxs76j28",
+        "title": "Expand the outreach",
+        "note": "",
         "areaId": "a_d4q7ig0emucyoq4w"
       },
       {
-        "id": "i_bu4pis5xmwtpr7s4",
-        "title": "Get ready to preach online",
-        "note": "Purity readiness, and what my footprint needs.",
-        "areaId": "a_t4nwh5czmucyoq4w"
+        "id": "i_8jhbtjh7mxs76j28",
+        "title": "Financial development",
+        "note": "",
+        "areaId": "a_9oaz1uz4muohzf1y"
       },
       {
-        "id": "i_ol25sxyzmwvf8of9",
-        "title": "Build relationship with my family",
-        "note": "A step toward relationship with them.",
+        "id": "i_239rwl2imxs76j28",
+        "title": "Think about family",
+        "note": "",
         "areaId": "a_i440wh9vmucyoq4w"
-      },
-      {
-        "id": "i_rk8vvbnxmwbqz6a7",
-        "title": "Digital cleanup",
-        "note": "Continually, every day but Sunday, through the end of the year.",
-        "areaId": null
-      },
-      {
-        "id": "i_fkw726qlmw130r11",
-        "title": "Health and strength",
-        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
-        "areaId": "a_6iees2memuenirlc"
       }
     ],
     "2026-12-18": [
