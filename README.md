@@ -16,6 +16,7 @@ Priorities are filed under categories in a fixed order. The default is **Faith, 
 
 ## Details worth knowing
 
+- **Prepared lists arrive on their own.** A list prepared for today or a later day, or for a stretch that is not over, is taken in the next time the app opens, with no tap. Each prepared version is taken once, so a day you change afterwards stays as you left it until a newer version is prepared. Days already past are never changed, and anything written against a day stays attached. The prepared lists are always fetched fresh from the network, falling back to the saved copy offline.
 - **Each day's list is independent.** Editing tomorrow's list never changes your usual list, and editing your usual list never rewrites a day you already set.
 - **Things you did that were not on the list** book under a category instead, and show up separately. Over time that is the clearest signal of what pulls you off plan.
 - **If a lower category gets attention while a higher one has nothing booked**, Today says so plainly. That is the whole point of the app.

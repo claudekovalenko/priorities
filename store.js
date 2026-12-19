@@ -85,6 +85,7 @@
       horizons: {},
       logs: [],
       reflections: {},
+      applied: {},
     };
   }
 
@@ -234,7 +235,16 @@
 
     const horizons = cleanHorizons(raw.horizons, areaIds);
 
-    return { version: SCHEMA_VERSION, settings, standing, areas, template, plans, horizons, logs, reflections };
+    // Which version of each prepared day or stretch was last taken in, so a
+    // new one is taken once and a list edited here afterwards is left alone.
+    const applied = {};
+    if (raw.applied && typeof raw.applied === 'object') {
+      for (const k of Object.keys(raw.applied)) {
+        if (typeof raw.applied[k] === 'string') applied[k] = raw.applied[k];
+      }
+    }
+
+    return { version: SCHEMA_VERSION, settings, standing, areas, template, plans, horizons, logs, reflections, applied };
   }
 
   // ---- Areas (optional tags that carry across days) ----------------------
@@ -894,6 +904,55 @@
     }).sort();
   }
 
+  // ---- Taking prepared lists in automatically ------------------------------
+  //
+  // A list prepared for today or a later day is what was asked for, so it is
+  // taken in on its own the first time it is seen, with no tap. Each prepared
+  // version is taken once: change the day here afterwards and it stays as you
+  // left it until a newer version is prepared. Days already past are never
+  // touched, and what was written against a day stays attached.
+
+  function listPrint(items) {
+    return JSON.stringify((items || []).map((it) => [it.title, it.note || '']));
+  }
+
+  function syncFromSeed(state, seed, today) {
+    if (!seed) return { state, changed: [] };
+    let s = state;
+    const applied = Object.assign({}, state.applied || {});
+    const changed = [];
+
+    for (const date of Object.keys(seed.plans || {}).sort()) {
+      if (date < today) continue;
+      const theirs = seed.plans[date];
+      if (!theirs || !theirs.length) continue;
+      const print = listPrint(theirs);
+      const key = 'plan:' + date;
+      if (applied[key] === print) continue;
+      applied[key] = print;
+      if (listPrint(planFor(s, date)) === print) continue;
+      s = planFor(s, date).length ? replacePlanFrom(s, seed, date) : addPlansFrom(s, seed, [date]);
+      changed.push(date);
+    }
+
+    for (const key of Object.keys(seed.horizons || {}).sort()) {
+      if (!isHorizonKey(key) || horizonSpan(key).to < today) continue;
+      const theirs = horizonFor(seed, key);
+      if (!theirs.length) continue;
+      const print = listPrint(theirs);
+      const akey = 'hz:' + key;
+      if (applied[akey] === print) continue;
+      applied[akey] = print;
+      if (listPrint(horizonFor(s, key)) === print) continue;
+      s = takeHorizonsFrom(s, seed, [key]);
+      changed.push(key);
+    }
+
+    const out = s === state ? clone(state) : s;
+    out.applied = applied;
+    return { state: out, changed };
+  }
+
   // Swap in a revised list for one day. Entries are re-attached by id, then by
   // title; anything left over moves off the list rather than being deleted.
   function replacePlanFrom(state, other, date) {
@@ -1204,6 +1263,7 @@
     monthKey,
     yearKey,
     LONG_KEY,
+    syncFromSeed,
     previousHorizonKey,
     carryableInto,
     carryOverInto,

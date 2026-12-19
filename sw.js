@@ -4,7 +4,7 @@
  * Bump CACHE when any shell file changes. The old cache is deleted on
  * activate, and the page is told a new version is waiting.
  */
-const CACHE = 'order-of-the-day-v104';
+const CACHE = 'order-of-the-day-v105';
 
 const SHELL = [
   './',
@@ -83,6 +83,24 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (!sameOrigin) return; // anything else: straight to the network
+
+  // The prepared lists: always ask the network first, past any HTTP cache,
+  // so a list prepared since the last visit shows up on the next open.
+  // The cached copy is only for when there is no signal.
+  if (url.pathname.endsWith('/seed.js')) {
+    event.respondWith(
+      fetch(req, { cache: 'no-cache' })
+        .then((res) => {
+          if (res && res.status === 200) {
+            const copy = res.clone();
+            caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
+          }
+          return res;
+        })
+        .catch(() => caches.match(req))
+    );
+    return;
+  }
 
   // Same-origin assets: serve from cache at once, refresh in the background.
   event.respondWith(

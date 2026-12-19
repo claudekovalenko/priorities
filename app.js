@@ -64,6 +64,17 @@
   // ---- State -------------------------------------------------------------
 
   let state = loadState();
+
+  // Take in any list prepared for today or later that has not been taken in
+  // yet, so a list asked for shows up without hunting for an Update button.
+  const synced = S.syncFromSeed(state, seedState(), S.dayKeyNow(S.dayStartHour(state)));
+  const syncedToday = synced.changed.includes(S.dayKeyNow(S.dayStartHour(state)));
+  state = synced.state;
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch (e) {
+    /* storage unavailable: the app still runs from memory */
+  }
   const ui = Object.assign({ tab: 'today', trendDays: 30 }, loadUi());
   if (!TABS.includes(ui.tab)) ui.tab = 'today';
   if (!TREND_RANGES.some((r) => r.days === ui.trendDays)) ui.trendDays = 30;
@@ -1138,4 +1149,5 @@
   }
 
   render();
+  if (syncedToday) toast('Today’s list is updated');
 })();

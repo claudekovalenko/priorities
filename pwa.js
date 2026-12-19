@@ -90,7 +90,12 @@
     // it is not an update, so it must not trigger a reload.
     const hadController = !!navigator.serviceWorker.controller;
 
-    navigator.serviceWorker.register('./sw.js').then((reg) => {
+    navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then((reg) => {
+      // Look for a new version each time the app is opened or brought back,
+      // not only when the browser gets round to it.
+      const check = () => reg.update().catch(() => {});
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check(); });
+
       // A worker already waiting means an update is ready from a previous visit.
       if (reg.waiting && navigator.serviceWorker.controller) offerUpdate(reg.waiting);
 

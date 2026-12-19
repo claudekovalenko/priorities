@@ -877,3 +877,43 @@ test('prepared stretches are offered when new or revised, and keep what was tick
   const ticked = S.updateHorizonItem(next, 'year:2026', S.horizonFor(next, 'year:2026')[0].id, { done: true });
   assert.deepEqual(S.horizonsDifferingFrom(ticked, theirs), [], 'ticking done is not a revision');
 });
+
+// ---- Taking prepared lists in automatically --------------------------------
+
+test('a list prepared for today or later is taken in once, with no tap', () => {
+  let s = planned('2026-12-19');
+  s = S.addLog(s, '2026-12-19', S.planFor(s, '2026-12-19')[0].id, 'Prayed', 1);
+  const seed = JSON.parse(JSON.stringify(s));
+  seed.plans['2026-12-19'] = [
+    { id: 'i_new1', title: S.planFor(s, '2026-12-19')[0].title, note: 'First.', areaId: null },
+    { id: 'i_new2', title: 'Podcast', note: '', areaId: null },
+  ];
+  seed.plans['2026-12-20'] = [{ id: 'i_new3', title: 'Church', note: '', areaId: null }];
+  seed.plans['2026-12-18'] = [{ id: 'i_old', title: 'Yesterday, changed', note: '', areaId: null }];
+  seed.horizons = { 'month:2026-12': [{ id: 'h_1', title: 'Dentist', note: '', areaId: null, done: false }] };
+
+  const first = S.syncFromSeed(s, seed, '2026-12-19');
+  s = first.state;
+  assert.deepEqual(S.planFor(s, '2026-12-19').map((it) => it.title), [seed.plans['2026-12-19'][0].title, 'Podcast']);
+  assert.equal(S.planFor(s, '2026-12-20')[0].title, 'Church', 'a later day with nothing set gets it too');
+  assert.equal(S.planFor(s, '2026-12-18').length, 0, 'a day already past is left alone');
+  assert.equal(S.horizonFor(s, 'month:2026-12')[0].title, 'Dentist');
+  assert.equal(S.logsForDate(s, '2026-12-19').length, 1, 'what was written stays');
+  assert.ok(first.changed.includes('2026-12-19'));
+
+  // Edited here afterwards: the same prepared version is not forced back.
+  s = S.addPlanItem(s, '2026-12-19', 'My own addition', '', null);
+  const again = S.syncFromSeed(s, seed, '2026-12-19');
+  assert.equal(again.changed.length, 0);
+  assert.equal(S.planFor(again.state, '2026-12-19').length, 3);
+
+  // A newer prepared version is taken in.
+  seed.plans['2026-12-19'].push({ id: 'i_new4', title: 'Family', note: '', areaId: null });
+  const third = S.syncFromSeed(again.state, seed, '2026-12-19');
+  assert.deepEqual(third.changed, ['2026-12-19']);
+  assert.equal(S.planFor(third.state, '2026-12-19').at(-1).title, 'Family');
+
+  // The record survives a save and load.
+  const back = S.normalize(JSON.parse(JSON.stringify(third.state)));
+  assert.equal(S.syncFromSeed(back, seed, '2026-12-19').changed.length, 0);
+});
