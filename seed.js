@@ -3836,45 +3836,39 @@ window.PRIORITY_SEED = {
     "2026-12-19": [
       {
         "id": "i_285q9ldpmvx7i7gp",
-        "title": "God",
+        "title": "The Lord",
         "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
-        "id": "i_6uz100dxmvx7i7gp",
-        "title": "Review goals and rhythms",
-        "note": "Daily through the end of the year. A priority.",
-        "areaId": null
+        "id": "i_m2y2f0l6mw130r11",
+        "title": "Health and strength",
+        "note": "The health stuff.",
+        "areaId": "a_6iees2memuenirlc"
       },
       {
-        "id": "i_17jlbsspmw131jtn",
-        "title": "Figure out church",
-        "note": "Make a step toward my home church today.",
-        "areaId": "a_d4q7ig0emucyoq4w"
-      },
-      {
-        "id": "i_gb1eymnhmwtpr7s4",
-        "title": "Get ready to preach online",
-        "note": "Purity readiness, and what my footprint needs.",
-        "areaId": "a_t4nwh5czmucyoq4w"
-      },
-      {
-        "id": "i_6z66cyjlmwvf8of9",
-        "title": "Build relationship with my family",
-        "note": "A step toward relationship with them.",
+        "id": "i_k2px2t09mxurswn2",
+        "title": "Family",
+        "note": "",
         "areaId": "a_i440wh9vmucyoq4w"
       },
       {
-        "id": "i_k1j70stimwbqz6a7",
-        "title": "Digital cleanup",
-        "note": "Continually, every day but Sunday, through the end of the year.",
+        "id": "i_l4ao6eqzmxurswn2",
+        "title": "Connection with other people",
+        "note": "",
         "areaId": null
       },
       {
-        "id": "i_m2y2f0l6mw130r11",
-        "title": "Health and strength",
-        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
-        "areaId": "a_6iees2memuenirlc"
+        "id": "i_q26owdhwmxurswn2",
+        "title": "Podcast",
+        "note": "Maybe some.",
+        "areaId": "a_t4nwh5czmucyoq4w"
+      },
+      {
+        "id": "i_e5hzeqbxmxurswn2",
+        "title": "Think about the future",
+        "note": "Guidance and leading, financially speaking.",
+        "areaId": "a_9oaz1uz4muohzf1y"
       }
     ],
     "2026-12-20": [
