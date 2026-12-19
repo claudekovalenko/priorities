@@ -536,11 +536,13 @@
     const onDay = new Set(S.planFor(state, date).map((it) => it.title.trim().toLowerCase()));
     let shown = 0;
 
-    for (const key of S.horizonsCovering(date)) {
+    // The long term sits under every day too, so each day's list is read
+    // against where it is all heading.
+    for (const key of S.horizonsCovering(date).concat(S.LONG_KEY)) {
       const items = S.horizonFor(state, key);
       const title = horizonName(key, date);
       const heading = h('div', { class: 'hz-head' },
-        h('h3', { text: S.horizonSpan(key).kind === 'week' ? title : (date === today() ? 'Rest of ' : '') + title }),
+        h('h3', { text: ['week', 'long'].includes(S.horizonSpan(key).kind) ? title : (date === today() ? 'Rest of ' : '') + title }),
         h('span', { class: 'hz-reach', text: horizonReach(key, date) }),
         h('button', { class: 'btn small', type: 'button', onclick: () => openAhead(key) }, items.length ? 'Edit' : 'Set'));
 

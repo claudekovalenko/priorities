@@ -4532,7 +4532,7 @@ window.PRIORITY_SEED = {
       {
         "id": "h_qy1g46wimwo69rsh",
         "title": "Get ready to preach online",
-        "note": "Two questions to settle. 1. Am I prepared from a purity standpoint? 2. With the footprint I have, do I need more time off, and what do I need to do to be eligible to create Christian content? David Laddie promoting Ivan, making Gen Z biblically literate, feels like a sign.",
+        "note": "Two questions to settle. 1. Am I prepared from a purity standpoint? 2. With the footprint I have, do I need more time off, and what do I need to do to be eligible to create Christian content? David Laddie promoting Ivan, making Gen Z biblically literate, feels like a sign. Toward 2027: weekly teaching series on Instagram, and the long-term goal of preaching through a book.",
         "areaId": "a_t4nwh5czmucyoq4w",
         "done": false
       },
@@ -4541,6 +4541,13 @@ window.PRIORITY_SEED = {
         "title": "Missionary work: can I go without getting in trouble?",
         "note": "Find out whether I can do missionary work, and how my online footprint affects it. Either way, prepare myself for it.",
         "areaId": "a_2f6pma6bmus4b33l",
+        "done": false
+      },
+      {
+        "id": "h_my2dge77mxf19na8",
+        "title": "Health and strength",
+        "note": "Get things done on it this month, not just set it up: the dentist, blood work and the food situation below. Toward 2027: Health and strength.",
+        "areaId": "a_6iees2memuenirlc",
         "done": false
       },
       {
@@ -4573,52 +4580,59 @@ window.PRIORITY_SEED = {
       },
       {
         "id": "h_ld30qgxjmx59dsnd",
-        "title": "AI work",
-        "note": "After seminary is done.",
+        "title": "AI work and strategy",
+        "note": "Now that seminary is done. Work out what I am pursuing. Toward 2027: financial preparation for marriage.",
         "areaId": "a_t4nwh5czmucyoq4w",
         "done": false
       },
       {
         "id": "h_lc4ynp2amx59dsnd",
         "title": "December break: think and plan",
-        "note": "Plan all kinds of stuff once seminary is finished.",
+        "note": "Plan all kinds of stuff now that seminary is finished, starting with 2027.",
         "areaId": null,
-        "done": false
-      },
-      {
-        "id": "h_my2dge77mxf19na8",
-        "title": "Support my health",
-        "note": "Get things done on it this year, not just set it up. Then carry it into next year.",
-        "areaId": "a_6iees2memuenirlc",
         "done": false
       }
     ],
     "month:2027-01": [
       {
+        "id": "h_dffpgad4mxv162c6",
+        "title": "Grow in prayer and the Word",
+        "note": "Start the year here: mornings and evenings, steadily. 2027 goal number one.",
+        "areaId": "a_ni4h5dgymucyoq4w",
+        "done": false
+      },
+      {
+        "id": "h_p4opo1yhmxv162c6",
+        "title": "Health and strength",
+        "note": "Keep December going: meal prep each week, and the strength goals.",
+        "areaId": "a_6iees2memuenirlc",
+        "done": false
+      },
+      {
         "id": "h_o6jckftzmxf2wvjs",
         "title": "Social media",
-        "note": "Preaching through books, and the Counsel of Many podcast.",
+        "note": "Preaching through books, and the Counsel of Many podcast. Toward 2027: weekly teaching series on Instagram, and the podcast.",
         "areaId": "a_d4q7ig0emucyoq4w",
         "done": false
       },
       {
         "id": "h_ck6q6wivmxf2wvjs",
         "title": "Invest in the local church",
-        "note": "",
+        "note": "Toward 2027: a church I feel settled and plugged into, and teaching there.",
         "areaId": "a_d4q7ig0emucyoq4w",
         "done": false
       },
       {
         "id": "h_xwpmlpuamxf2wvjs",
         "title": "Individual discipleship",
-        "note": "",
+        "note": "Toward 2027: disciple-making capacity, and the long-term goal of developing disciples.",
         "areaId": "a_d4q7ig0emucyoq4w",
         "done": false
       },
       {
         "id": "h_uhcpvu7nmxf2wvjs",
         "title": "Relationships with influencers",
-        "note": "Develop them and keep in contact, even when it feels weird.",
+        "note": "Develop them and keep in contact, even when it feels weird. Toward 2027: the push toward revival.",
         "areaId": null,
         "done": false
       }
@@ -4745,7 +4759,7 @@ window.PRIORITY_SEED = {
       {
         "id": "h_8t10anyzmxnzp13t",
         "title": "Work out my AI strategy",
-        "note": "What it looks like specifically: what I am pursuing, and what I am doing.",
+        "note": "What it looks like specifically: what I am pursuing, and what I am doing. Part of December: AI work and strategy.",
         "areaId": "a_t4nwh5czmucyoq4w",
         "done": false
       }
