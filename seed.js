@@ -4006,44 +4006,32 @@ window.PRIORITY_SEED = {
       {
         "id": "i_kydmdwemmvx7i7gp",
         "title": "God",
-        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
+        "note": "Think about God first.",
         "areaId": "a_ni4h5dgymucyoq4w"
-      },
-      {
-        "id": "i_74z3825kmvx7i7gp",
-        "title": "Review goals and rhythms",
-        "note": "Daily through the end of the year. A priority.",
-        "areaId": null
-      },
-      {
-        "id": "i_wgrllpzwmw131jtn",
-        "title": "Figure out church",
-        "note": "Make a step toward my home church today.",
-        "areaId": "a_d4q7ig0emucyoq4w"
-      },
-      {
-        "id": "i_7mvlo2hxmwtpr7s4",
-        "title": "Get ready to preach online",
-        "note": "Purity readiness, and what my footprint needs.",
-        "areaId": "a_t4nwh5czmucyoq4w"
-      },
-      {
-        "id": "i_7ouekj3fmwvf8of9",
-        "title": "Build relationship with my family",
-        "note": "A step toward relationship with them.",
-        "areaId": "a_i440wh9vmucyoq4w"
-      },
-      {
-        "id": "i_tyv0h6qlmwbqz6a7",
-        "title": "Digital cleanup",
-        "note": "Continually, every day but Sunday, through the end of the year.",
-        "areaId": null
       },
       {
         "id": "i_sfoegjxymw130r11",
         "title": "Health and strength",
         "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
         "areaId": "a_6iees2memuenirlc"
+      },
+      {
+        "id": "i_bpt2qdj4mxxwvzin",
+        "title": "Marriage",
+        "note": "",
+        "areaId": "a_blg8d4dnmucyoq4w"
+      },
+      {
+        "id": "i_atw4h35umxxwvzin",
+        "title": "Have some fun",
+        "note": "",
+        "areaId": null
+      },
+      {
+        "id": "i_u3446esmmxxwvzin",
+        "title": "Podcast",
+        "note": "Maybe some. That would be nice.",
+        "areaId": "a_t4nwh5czmucyoq4w"
       }
     ],
     "2026-12-22": [
