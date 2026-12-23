@@ -4058,20 +4058,26 @@ window.PRIORITY_SEED = {
       {
         "id": "i_72dtdhcymvx7i7gp",
         "title": "God",
-        "note": "Time with the Lord.",
+        "note": "",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
-        "id": "i_ulr81bhrmxzq5oko",
-        "title": "Marriage",
-        "note": "",
-        "areaId": "a_blg8d4dnmucyoq4w"
-      },
-      {
-        "id": "i_k6pph7vsmxzq5oko",
-        "title": "Seeking development",
+        "id": "i_d3tovg92my0ialxy",
+        "title": "Purity",
         "note": "",
         "areaId": null
+      },
+      {
+        "id": "i_pkh2za92my0ialxy",
+        "title": "Wrap presents",
+        "note": "Maybe.",
+        "areaId": "a_vban11q9mucyoq4w"
+      },
+      {
+        "id": "i_kqqocpjymy0ialxy",
+        "title": "Get ready to preach online",
+        "note": "Prepare my preaching plans.",
+        "areaId": "a_t4nwh5czmucyoq4w"
       }
     ],
     "2026-12-24": [
