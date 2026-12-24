@@ -4084,44 +4084,14 @@ window.PRIORITY_SEED = {
       {
         "id": "i_i9t8z856mvx7i7gp",
         "title": "God",
-        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
+        "note": "",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
-        "id": "i_5pq3exjimvx7i7gp",
-        "title": "Review goals and rhythms",
-        "note": "Daily through the end of the year. A priority.",
+        "id": "i_ez0ob1vxmy23xnb5",
+        "title": "Purity",
+        "note": "",
         "areaId": null
-      },
-      {
-        "id": "i_0ra3x638mw131jtn",
-        "title": "Figure out church",
-        "note": "Make a step toward my home church today.",
-        "areaId": "a_d4q7ig0emucyoq4w"
-      },
-      {
-        "id": "i_dun9ievzmwtpr7s4",
-        "title": "Get ready to preach online",
-        "note": "Purity readiness, and what my footprint needs.",
-        "areaId": "a_t4nwh5czmucyoq4w"
-      },
-      {
-        "id": "i_kao257tgmwvf8of9",
-        "title": "Build relationship with my family",
-        "note": "A step toward relationship with them.",
-        "areaId": "a_i440wh9vmucyoq4w"
-      },
-      {
-        "id": "i_jan8u3gqmwbqz6a7",
-        "title": "Digital cleanup",
-        "note": "Continually, every day but Sunday, through the end of the year.",
-        "areaId": null
-      },
-      {
-        "id": "i_1khcutmmmw130r11",
-        "title": "Health and strength",
-        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
-        "areaId": "a_6iees2memuenirlc"
       }
     ],
     "2026-12-25": [
