@@ -4186,38 +4186,44 @@ window.PRIORITY_SEED = {
       {
         "id": "i_fxmlxc6vmvx7i7gp",
         "title": "God",
-        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
+        "note": "Put the Lord first.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
-        "id": "i_7sh4nnsomvx7i7gp",
-        "title": "Review goals and rhythms",
-        "note": "Daily through the end of the year. A priority.",
+        "id": "i_6tg1r4s4my6ntj8i",
+        "title": "Purity",
+        "note": "",
         "areaId": null
+      },
+      {
+        "id": "i_4ria3mt1my6ntj8i",
+        "title": "Mission",
+        "note": "",
+        "areaId": "a_d4q7ig0emucyoq4w"
       },
       {
         "id": "i_k6eq7mi8mw131jtn",
         "title": "Figure out church",
-        "note": "Make a step toward my home church today.",
+        "note": "Find a church home.",
         "areaId": "a_d4q7ig0emucyoq4w"
       },
       {
-        "id": "i_7ujewg9pmwtpr7s4",
-        "title": "Get ready to preach online",
-        "note": "Purity readiness, and what my footprint needs.",
-        "areaId": "a_t4nwh5czmucyoq4w"
+        "id": "i_pgwgl8cdmy6ntj8i",
+        "title": "Confidence and security in relationships",
+        "note": "How to pursue that.",
+        "areaId": "a_blg8d4dnmucyoq4w"
       },
       {
-        "id": "i_vjb08umemwvf8of9",
-        "title": "Build relationship with my family",
-        "note": "A step toward relationship with them.",
-        "areaId": "a_i440wh9vmucyoq4w"
+        "id": "i_opxh2y8xmy6ntj8i",
+        "title": "Social media",
+        "note": "",
+        "areaId": "a_d4q7ig0emucyoq4w"
       },
       {
-        "id": "i_ovzngdqemw130r11",
-        "title": "Health and strength",
-        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
-        "areaId": "a_6iees2memuenirlc"
+        "id": "i_9y8vxjapmy6ntj8i",
+        "title": "AI financial development",
+        "note": "",
+        "areaId": "a_9oaz1uz4muohzf1y"
       }
     ],
     "2026-12-28": [
