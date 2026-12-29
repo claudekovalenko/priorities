@@ -4230,44 +4230,44 @@ window.PRIORITY_SEED = {
       {
         "id": "i_i9i7w5wvmvx7i7gp",
         "title": "God",
-        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
+        "note": "Seek the Lord first.",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
-        "id": "i_stvjqjsumvx7i7gp",
-        "title": "Review goals and rhythms",
-        "note": "Daily through the end of the year. A priority.",
+        "id": "i_21gm7ottmy8403j7",
+        "title": "Purity",
+        "note": "",
         "areaId": null
       },
       {
-        "id": "i_hjhbzhnwmw131jtn",
-        "title": "Figure out church",
-        "note": "Make a step toward my home church today.",
+        "id": "i_f6m5tr5wmy8403j7",
+        "title": "Mission",
+        "note": "",
         "areaId": "a_d4q7ig0emucyoq4w"
       },
       {
-        "id": "i_e8c1rpwtmwtpr7s4",
-        "title": "Get ready to preach online",
-        "note": "Purity readiness, and what my footprint needs.",
-        "areaId": "a_t4nwh5czmucyoq4w"
+        "id": "i_smuxz1dbmy8403j7",
+        "title": "Figure out church",
+        "note": "Find a church home.",
+        "areaId": "a_d4q7ig0emucyoq4w"
       },
       {
-        "id": "i_yatlijfpmwvf8of9",
-        "title": "Build relationship with my family",
-        "note": "A step toward relationship with them.",
-        "areaId": "a_i440wh9vmucyoq4w"
+        "id": "i_psqx70yvmy8403j7",
+        "title": "Confidence and security in relationships",
+        "note": "How to pursue that.",
+        "areaId": "a_blg8d4dnmucyoq4w"
       },
       {
-        "id": "i_s7ghuyz5mwbqz6a7",
-        "title": "Digital cleanup",
-        "note": "Continually, every day but Sunday, through the end of the year.",
-        "areaId": null
+        "id": "i_a7fmq9v5my8403j7",
+        "title": "Social media",
+        "note": "",
+        "areaId": "a_d4q7ig0emucyoq4w"
       },
       {
-        "id": "i_wy4jjopsmw130r11",
-        "title": "Health and strength",
-        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
-        "areaId": "a_6iees2memuenirlc"
+        "id": "i_qoa8xdlymy8403j7",
+        "title": "AI financial development",
+        "note": "",
+        "areaId": "a_9oaz1uz4muohzf1y"
       }
     ],
     "2026-12-29": [
