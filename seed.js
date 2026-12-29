@@ -4274,44 +4274,20 @@ window.PRIORITY_SEED = {
       {
         "id": "i_hqwtwr2qmvx7i7gp",
         "title": "God",
-        "note": "Number one. Prayer and the Word in the morning, and a little again in the evening. Gently.",
+        "note": "",
         "areaId": "a_ni4h5dgymucyoq4w"
       },
       {
-        "id": "i_j0uwy4b3mvx7i7gp",
-        "title": "Review goals and rhythms",
-        "note": "Daily through the end of the year. A priority.",
+        "id": "i_cczacsi1my910lob",
+        "title": "Purity",
+        "note": "",
         "areaId": null
       },
       {
-        "id": "i_omthtthkmw131jtn",
-        "title": "Figure out church",
-        "note": "Make a step toward my home church today.",
-        "areaId": "a_d4q7ig0emucyoq4w"
-      },
-      {
-        "id": "i_74pcb1fgmwtpr7s4",
-        "title": "Get ready to preach online",
-        "note": "Purity readiness, and what my footprint needs.",
-        "areaId": "a_t4nwh5czmucyoq4w"
-      },
-      {
-        "id": "i_hzmj4yhjmwvf8of9",
-        "title": "Build relationship with my family",
-        "note": "A step toward relationship with them.",
-        "areaId": "a_i440wh9vmucyoq4w"
-      },
-      {
-        "id": "i_ldng1r5gmwbqz6a7",
-        "title": "Digital cleanup",
-        "note": "Continually, every day but Sunday, through the end of the year.",
+        "id": "i_h3ib6g13my910lob",
+        "title": "Don’t let other people dictate my priorities",
+        "note": "",
         "areaId": null
-      },
-      {
-        "id": "i_kj8dxsadmw130r11",
-        "title": "Health and strength",
-        "note": "Discipline with my health: eat from what I prepped, and keep gaining strength.",
-        "areaId": "a_6iees2memuenirlc"
       }
     ],
     "2026-12-30": [
